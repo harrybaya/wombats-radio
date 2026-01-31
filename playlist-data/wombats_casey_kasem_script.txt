@@ -1,0 +1,47 @@
+And now, here's the countdown for the Top 10 Most Played Tracks.
+Number 10: Artist - Title. Played 666 times.
+Number 9: Peter - Paul. Played 32 times.
+Number 8: Bob Dylan - Knocking on Heaven's Door. Played 19 times.
+Number 7: Johnny Cash - Any Old Wind That Blows. Played 19 times.
+Number 6: Guy Clark - Baton Rouge. Played 18 times.
+Number 5: Ryan Bingham - The Weary Kind. Played 16 times.
+Number 4: Crosby - Stills. Played 16 times.
+Number 3: Chris Knight - Highway Junkie. Played 16 times.
+Number 2: John Hartford - Blackberry Blossom. Played 15 times.
+Number 1: George Harrison - My Sweet Lord. Played 15 times.
+
+And now, here's the countdown for the Top 10 Most Played Songs.
+Number 10: Title. Played 666 times.
+Number 9: Paul. Played 32 times.
+Number 8: Whiskey Before Breakfast. Played 25 times.
+Number 7: Knocking on Heaven's Door. Played 25 times.
+Number 6: Spanish Dancer. Played 21 times.
+Number 5: Any Old Wind That Blows. Played 19 times.
+Number 4: A Whiter Shade of Pale. Played 18 times.
+Number 3: Time After Time. Played 18 times.
+Number 2: Baton Rouge. Played 18 times.
+Number 1: The Weary Kind. Played 17 times.
+
+And now, here's the countdown for the Top 10 Artists.
+Number 10: Artist. Played 666 times.
+Number 9: John Hartford. Played 58 times.
+Number 8: Johnny Cash. Played 53 times.
+Number 7: Willie Nelson. Played 53 times.
+Number 6: Joan Baez. Played 50 times.
+Number 5: Paul Simon. Played 50 times.
+Number 4: Alan Jackson. Played 48 times.
+Number 3: Jon Stewart. Played 46 times.
+Number 2: Unknown. Played 45 times.
+Number 1: The Petersons. Played 41 times.
+
+And now, here's the countdown for Harry's Favorite Songs.
+Number 10: John Hartford - Blackberry Blossom. Played 10 times.
+Number 9: Lyle Lovett - This Old Porch. Played 9 times.
+Number 8: Guy Clark - Baton Rouge. Played 9 times.
+Number 7: Johnny Cash - Any Old Wind That Blows. Played 8 times.
+Number 6: Cyndi Lauper - Time After Time. Played 6 times.
+Number 5: Bud and Travis - Truly Do. Played 6 times.
+Number 4: George Harrison - My Sweet Lord. Played 6 times.
+Number 3: Kenny Rogers - Ruby. Played 6 times.
+Number 2: Sonny James - Young Love. Played 6 times.
+Number 1: Johnny Lee - Picking Up Strangers. Played 5 times.

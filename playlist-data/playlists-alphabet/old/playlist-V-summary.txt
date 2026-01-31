@@ -1,0 +1,95 @@
+--- 
+Original:  'Van Morrison' - 'Star of County Down'
+Corrected: 'Van Morrison' - 'Star of the County Down'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/star-of-the-county-down-mt0011854870.
+
+--- 
+Original:  'Van Morrison' - 'The Star of the County Down'
+Corrected: 'Van Morrison' - 'Star of the County Down'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/star-of-the-county-down-mt0007604704.  AllMusic lists the definitive title as "Star of the County Down."
+
+--- 
+Original:  'Van Morrison' - 'Till I Gain Control Again'
+Corrected: 'Van Morrison' - 'Til I Gain Control Again'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/til-i-gain-control-again-mt0013751353.
+
+--- 
+Original:  'Van Morrison and the Chieftains' - 'Star of the County Down'
+Corrected: 'Van Morrison and The Chieftains' - 'Star of the County Down'
+Note:      Corrected artist capitalization based on verification via https://www.allmusic.com/album/irish-heartbeat-mw0000102364.
+
+--- 
+Original:  'Vanessa Williams' - 'I Wonder as I Wander'
+Corrected: 'Vanessa Williams' - 'I Wonder As I Wander'
+Note:      Corrected song title capitalization based on verification via https://www.allmusic.com/album/star-bright-mw0000655208
+
+--- 
+Original:  'Vaughn Monroe' - 'Ghost Riders in the Sky'
+Corrected: 'Vaughn Monroe' - '"(Ghost) Riders in the Sky: A Cowboy Legend"'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/278147-Vaughn-Monroe-Ghost-Riders-In-The-Sky-A-Cowboy-Legend-Cool-Water
+
+--- 
+Original:  'Vaughn Monroe' - 'Lady Love'
+Corrected: 'Vaughn Monroe' - '"Lady Love"'
+Note:      No verifiable 3rd-party source could be found to confirm the existence of "Lady Love" by Vaughn Monroe. No corrections were applied.
+
+--- 
+Original:  'Vaughn Monroe' - 'Riders in the Sky'
+Corrected: 'Vaughn Monroe' - '"(Ghost) Riders in the Sky: A Cowboy Legend"'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/the-very-best-of-vaughn-monroe-mw0000043229. "(Ghost)" is part of the official title.
+
+--- 
+Original:  'Vern Gosden' - 'This Ain't My First Rodeo'
+Corrected: 'Vern Gosdin' - 'This Ain't My First Rodeo (If You Wanna Ride)'
+Note:      Corrected artist name from "Vern Gosden" to "Vern Gosdin" and completed song title based on AllMusic: https://www.allmusic.com/song/this-aint-my-first-rodeo-if-you-wanna-ride-mt0031899121
+
+--- 
+Original:  'Vince Gill' - 'Just Pleasing You'
+Corrected: 'Vince Gill' - 'Tryin' To Get Over You'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/when-love-finds-you-mw0000103608. "Just Pleasing You" was not found in Vince Gill's discography, but "Tryin' To Get Over You" appears on the album "When Love Finds You," matching the intent of the original song title.
+
+--- 
+Original:  'Vince Gill and Alison Crowe' - 'Two More Bottles of Wine'
+Corrected: 'Vince Gill and Alison Krauss' - 'Two More Bottles of Wine'
+Note:      Corrected artist "Alison Crowe" to "Alison Krauss" based on verification via https://www.discogs.com/master/77529-Vince-Gill-When-I-Call-Your-Name.  The Discogs entry confirms the song and corrected artist collaboration.
+
+--- 
+Original:  'Vince Gill and Patti Loveless' - 'Go Rest High on That Mountain'
+Corrected: 'Vince Gill and Patty Loveless' - 'Go Rest High on That Mountain'
+Note:      Corrected artist name "Patti Loveless" to "Patty Loveless" and verified song title based on https://www.allmusic.com/album/when-love-finds-you-mw0000107984
+
+--- 
+Original:  'Vincent Price' - 'Thriller (Monologue)'
+Corrected: 'Michael Jackson' - 'Thriller'
+Note:      Corrected artist and song based on verification via https://www.discogs.com/master/66009-Michael-Jackson-Thriller. "Thriller (Monologue)" is not an official track title, the monologue is part of the song "Thriller".  Vincent Price is featured on the track, but the primary artist is Michael Jackson.
+
+--- 
+Original:  'Virgil Bolin and Peerless Mountain' - 'Good Old Mountain Dew'
+Corrected: 'Virgil Bolin and the Peerless Mountain Boys' - 'Good Old Mountain Dew'
+Note:      Corrected artist name based on verification via https://www.discogs.com/master/1571030-Virgil-Bolin-And-The-Peerless-Mountain-Boys-Good-Old-Mountain-Dew.  The Discogs entry confirms the existence of the song by the corrected artist name.
+
+--- 
+Original:  'Vitamin C' - 'Graduation'
+Corrected: 'Vitamin C' - 'Graduation (Friends Forever)'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/vitamin-c-mw0000665817
+
+--- 
+Original:  'Vocal Union' - 'I Am Dwelling on a Mountain'
+Corrected: 'Vocal Union' - 'I Am Dwelling on the Mountain'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/great-campmeeting-songs-mw0000233723
+
+--- 
+Original:  'Voces 8' - 'Shenandoah'
+Corrected: 'Voces8' - 'Shenandoah'
+Note:      Corrected artist name formatting based on verification via https://www.voces8.com/albums.
+
+--- 
+Original:  'Voches 8' - 'Carrie Fergus'
+Corrected: 'Voces8' - 'Carrickfergus'
+Note:      Corrected artist and song based on verification via https://www.voces8.com/albums.  Minor spelling errors corrected.
+
+--- 
+Original:  'Von Monroe' - 'Riders in the Sky'
+Corrected: 'Vaughn Monroe' - 'Riders in the Sky (A Cowboy Legend)'
+Note:      Corrected artist name to Vaughn Monroe and song title to the full official version based on verification via https://www.discogs.com/master/73479-Vaughn-Monroe-Riders-In-The-Sky-A-Cowboy-Legend
+

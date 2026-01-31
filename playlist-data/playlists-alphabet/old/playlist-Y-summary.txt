@@ -1,0 +1,15 @@
+--- 
+Original:  'Yiruma' - 'River Flows In You'
+Corrected: 'Yiruma' - 'River Flows in You'
+Note:      Corrected minor capitalization in song title to match official title.
+
+--- 
+Original:  'Yo-Yo Ma' - 'Hard Times'
+Corrected: 'Yo-Yo Ma' - 'Hard Times Come Again No More'
+Note:      Corrected song title to the full, official title from Yo-Yo Ma's discography, recognizing "Hard Times" as a common shortened version.
+
+--- 
+Original:  'Young People's Chorus of New York City' - 'Weemaway (The Lion Sleeps Tonight)'
+Corrected: 'Young People's Chorus of New York City' - 'Wimoweh (The Lion Sleeps Tonight)'
+Note:      Corrected song title to the definitive title "Wimoweh (The Lion Sleeps Tonight)" based on common phonetic variation and presence in the YPCNYC discography.
+

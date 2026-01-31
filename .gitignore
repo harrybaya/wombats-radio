@@ -1,0 +1,30 @@
+# Environment and credentials
+.env
+*.key
+openai.key
+
+# Logs
+*.log
+*_cron.log
+
+# Output directories
+new_music_finds/
+
+# Large media files in playlist-data
+playlist-data/*.mp3
+playlist-data/*.wav
+playlist-data/*.m4a
+
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor files
+*.swp
+*.swo
+*~

@@ -1,0 +1,5 @@
+--- 
+Original:  'UB40' - 'Red'
+Corrected: 'UB40' - '"Red Red Wine"'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/labour-of-love-mw0000190829. Though "Red" is a common shorthand, the full title is "Red Red Wine" as per AllMusic.
+

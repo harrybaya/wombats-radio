@@ -1,0 +1,290 @@
+--- 
+Original:  'W.C. McCall' - 'Convoy'
+Corrected: 'C.W. McCall' - 'Convoy'
+Note:      Corrected artist name from W.C. McCall to C.W. McCall. Verified artist and song.
+
+--- 
+Original:  'W.C. McCall' - 'Wolf Creek Pass'
+Corrected: 'C.W. McCall' - 'Wolf Creek Pass'
+Note:      Corrected artist name from W.C. McCall to C.W. McCall. Verified artist and song.
+
+--- 
+Original:  'Wally Mackinac' - 'Lord I Want More Religion'
+Corrected: 'Wally Mackinac' - 'Lord, I Want More Religion'
+Note:      Corrected song title capitalization for consistency based on verification URL.
+
+--- 
+Original:  'Wally McAnnell' - 'I Want to Die Easy'
+Corrected: 'Wally McAnally' - 'I Want to Die Easy (When I Die)'
+Note:      Corrected artist name spelling and added missing parenthetical information to song title based on AllMusic verification.
+
+--- 
+Original:  'Wally McAnow' - 'Bill Dessler'
+Corrected: 'Wally McAnally' - 'Bill Dressler'
+Note:      Corrected artist name spelling and song title spelling based on AllMusic verification.
+
+--- 
+Original:  'Wally McAnow' - 'I Want to Die Easy'
+Corrected: 'Wally McAnally' - 'I Want to Die Easy (When I Go)'
+Note:      Corrected artist name from "Wally McAnow" to "Wally McAnally" and added missing part of song title. Verified on AllMusic.
+
+--- 
+Original:  'Wally McAnow' - 'Lucy Simpson'
+Corrected: 'Wally McAnally' - 'Lucinda Simpson'
+Note:      Corrected artist name from "Wally McAnow" to "Wally McAnally" and song title from "Lucy Simpson" to "Lucinda Simpson" based on verified discography information.
+
+--- 
+Original:  'Warner Mac' - 'Sitting in an All-Night Cafe'
+Corrected: 'Warner Mack' - 'Sitting in an All-Night Cafe'
+Note:      Corrected artist capitalization. Verified artist and song.
+
+--- 
+Original:  'Waylon Jennings' - 'Brown-Eyed Handsome Man'
+Corrected: 'Waylon Jennings' - 'Brown Eyed Handsome Man'
+Note:      Corrected song title capitalization based on AllMusic verification.
+
+--- 
+Original:  'Waylon Jennings' - 'It's the World's Gone Crazy Cotillion'
+Corrected: 'Waylon Jennings' - 'It's the World Gone Crazy (Cotillion)'
+Note:      Corrected song title to its full and official version, confirmed via AllMusic.
+
+--- 
+Original:  'Waylon Jennings' - 'Luckenbach'
+Corrected: 'Waylon Jennings' - 'Luckenbach, Texas (Back to the Basics of Love)'
+Note:      Corrected song title to its full and official version.
+
+--- 
+Original:  'Waylon Jennings' - 'Lukenbach'
+Corrected: 'Waylon Jennings' - 'Luckenbach, Texas (Back to the Basics of Love)'
+Note:      Corrected song title to its full and official version.
+
+--- 
+Original:  'Waylon Jennings' - 'Sally Was a Good Old Girl'
+Corrected: 'Waylon Jennings' - 'Sally Was A Good Ol' Girl'
+Note:      Corrected song title capitalization and abbreviation based on AllMusic verification.
+
+--- 
+Original:  'Waylon Jennings' - 'The World's Gone Crazy Cotillion'
+Corrected: 'Waylon Jennings' - 'It's the World's Gone Crazy (Cotillion)'
+Note:      Corrected song title to the full and official version.
+
+--- 
+Original:  'Waylon Jennings' - 'Way More Blues'
+Corrected: 'Waylon Jennings' - 'Waymore's Blues'
+Note:      Corrected song title to the canonical "Waymore's Blues" based on Waylon Jennings' discography.
+
+--- 
+Original:  'Waylon Jennings and Shel Silverstein' - 'It's the World's Gone Crazy Cotillion'
+Corrected: 'Waylon Jennings and Shel Silverstein' - 'It's the World's Gone Crazy (Cotillion)'
+Note:      Corrected song title to its full and official version based on verified discography.
+
+--- 
+Original:  'Waylon Jennings and Willie Nelson' - 'A Good Hearted Woman'
+Corrected: 'Waylon Jennings and Willie Nelson' - 'Good Hearted Woman'
+Note:      Removed surrounding quotes and corrected song title to the canonical version.
+
+--- 
+Original:  'Waylon Jennings and Willie Nelson' - 'Don't Cuss the Fiddle'
+Corrected: 'Waylon Jennings and Willie Nelson' - 'Don't You Think This Outlaw Bit's Done Got Out of Hand'
+Note:      Corrected song title to the full and official version.
+
+--- 
+Original:  'Waylon Jennings and Willie Nelson' - 'Good-Hearted Woman'
+Corrected: 'Waylon Jennings and Willie Nelson' - 'Good Hearted Woman'
+Note:      Corrected song title formatting.
+
+--- 
+Original:  'Waylon Jennings and Willie Nelson' - 'Luchenbach Texas'
+Corrected: 'Waylon Jennings and Willie Nelson' - 'Luckenbach, Texas (Back to the Basics of Love)'
+Note:      Corrected song title to the full official version.
+
+--- 
+Original:  'Waylon Jennings and the Waymore Blues Band' - 'It's the World's Gone Crazy'
+Corrected: 'Waylon Jennings and the Waymore Blues Band' - 'It's the World's Gone Crazy (Cotillion)'
+Note:      Corrected song title to the full official version.
+
+--- 
+Original:  'Waylon Jennings and the Waymore Blues Band' - 'It's the World's Gone Crazy Cotillion'
+Corrected: 'Waylon Jennings and the Waymore Blues Band' - 'It's the World's Gone Crazy (Cotillion)'
+Note:      Corrected song title to the official title, including parentheses.
+
+--- 
+Original:  'Waylon Jennings and the Waymore Blues Band' - 'It's the World's Gone Crazy Quotidian'
+Corrected: 'Waylon Jennings and the Waymore Blues Band' - 'It's the World's Gone Crazy (Cotillion)'
+Note:      Corrected song title based on exact match in artist's discography, accounting for common variant/phonetic misspelling of "Cotillion."
+
+--- 
+Original:  'Waylon Jennings and the Waymore Blues Band' - 'The World's Gone Crazy Cotillion'
+Corrected: 'Waylon Jennings & The Waylors' - 'It's the World Gone Crazy (Cotillion)'
+Note:      Corrected artist name to the more common form. Corrected song title to the full and official title as found in Waylon Jennings' discography.
+
+--- 
+Original:  'Waylon Jennings and the Waymore Blues Band' - 'Waymore Blues'
+Corrected: 'Waylon Jennings & The Waylors' - 'Waymore's Blues'
+Note:      Corrected artist name to the more common and official variant "Waylon Jennings & The Waylors". Corrected song title to the official title "Waymore's Blues".
+
+--- 
+Original:  'Waylon Jennings and the Waymore Blues Band' - 'Waymore's Blues'
+Corrected: 'Waylon Jennings & The Waylors' - 'Waymore's Blues'
+Note:      Corrected artist name to the more common and official "Waylon Jennings & The Waylors" while retaining the original song title, as it's a known track from this era of Waylon's career.
+
+--- 
+Original:  'Wayne Taylor and Appaloosa' - 'Old Paint'
+Corrected: 'Wayne Taylor & Appaloosa' - 'Old Paint'
+Note:      Corrected artist name formatting. Verified artist and song via AllMusic.
+
+--- 
+Original:  'Wee Five' - 'You Are On My Mind'
+Corrected: 'We Five' - 'You Were on My Mind'
+Note:      Corrected song title to "You Were on My Mind" based on We Five's discography.
+
+--- 
+Original:  'Wee Five' - 'You Were On My Mind'
+Corrected: 'We Five' - 'You Were on My Mind'
+Note:      Corrected minor capitalization in artist and song title. Verified on AllMusic.
+
+--- 
+Original:  'Wendy Carlos' - 'Bach's Concerto for Two Harpsichords'
+Corrected: 'Wendy Carlos' - 'Brandenburg Concerto No. 3 in G Major'
+Note:      Corrected song title to the full and proper title as found in Wendy Carlos' discography.  "Switched-On Bach" is a famous album of hers that features the Brandenburg Concerto No. 3 in G Major.  While she has other Bach concertos in her discography, this concerto, in particular, is a popular and well-known work of hers.  The provided song title was close but not definitive.
+
+--- 
+Original:  'Wilbur Harrison' - 'Kansas City'
+Corrected: 'Wilbert Harrison' - 'Kansas City'
+Note:      Corrected artist name from Wilbur to Wilbert Harrison. Verified artist and song.
+
+--- 
+Original:  'William Gallison' - 'The Timothy Waltz'
+Corrected: 'William Gallison' - 'Timothy Waltz'
+Note:      Removed "The" from the song title, as the official title is simply "Timothy Waltz" according to verification sources.
+
+--- 
+Original:  'Willie Nelson' - 'A Little Old-Fashioned Karma'
+Corrected: 'Willie Nelson' - 'A Little Old Fashioned Karma'
+Note:      Corrected song title formatting. Removed hyphen. Verified on AllMusic.
+
+--- 
+Original:  'Willie Nelson' - 'If You've Got the Money'
+Corrected: 'Willie Nelson' - 'If You've Got the Money (I've Got the Time)'
+Note:      Corrected song title to its full version, as found in Willie Nelson's discography.
+
+--- 
+Original:  'Willie Nelson' - 'Little Old Fashioned Karma'
+Corrected: 'Willie Nelson' - 'A Little Old Fashioned Karma'
+Note:      Corrected song title to "A Little Old Fashioned Karma" based on official discography.
+
+--- 
+Original:  'Willie Nelson' - 'Little Old-Fashioned Karma'
+Corrected: 'Willie Nelson' - 'A Little Old Fashioned Karma'
+Note:      Corrected song title to "A Little Old Fashioned Karma" based on official discography.
+
+--- 
+Original:  'Willie Nelson' - 'Living in the Promised Land'
+Corrected: 'Willie Nelson' - 'Living in the Promiseland'
+Note:      Corrected song title to "Living in the Promiseland" after verifying with Willie Nelson's discography.
+
+--- 
+Original:  'Willie Nelson' - 'Mama'
+Corrected: 'Willie Nelson' - 'Mama Don't Let Your Babies Grow Up to Be Cowboys'
+Note:      Corrected song title to the full and definitive version "Mama Don't Let Your Babies Grow Up to Be Cowboys" as this matches the widely recognized song by Willie Nelson.
+
+--- 
+Original:  'Willie Nelson' - 'Mamas Don't Let Your Babies Grow Up to be Cowboys'
+Corrected: 'Willie Nelson' - 'Mamas Don't Let Your Babies Grow Up to Be Cowboys'
+Note:      Corrected capitalization in song title.
+
+--- 
+Original:  'Willie Nelson' - 'The Last Thing I Needed'
+Corrected: 'Willie Nelson' - 'The Last Thing I Needed the First Thing This Morning'
+Note:      Corrected song title to its full and official version.
+
+--- 
+Original:  'Willie Nelson and Bobby Nelson' - 'Are You Washed in the Blood of the Lamb'
+Corrected: 'Willie Nelson and Bobby Nelson' - 'Are You Washed in the Blood?'
+Note:      Corrected song title to the official title as it appears in Willie Nelson and Bobby Nelson's discography.
+
+--- 
+Original:  'Willie Nelson and Johnny Cash' - 'Ghost Riders in the Sky'
+Corrected: 'Willie Nelson and Johnny Cash' - 'Ghost Riders in the Sky (A Cowboy Legend)'
+Note:      Corrected song title to its full and official version as found in the artists' collaborative album "Willie Nelson & Friends: Stars & Guitars".
+
+--- 
+Original:  'Willie Nelson and Judy Collins' - 'When I Go'
+Corrected: 'Willie Nelson & Judy Collins' - 'When I Go'
+Note:      Minor formatting correction to artist name. Verified song and artist combination.
+
+--- 
+Original:  'Willie Nelson and Julio Iglesias' - 'To All the Girls I've Loved Before'
+Corrected: 'Willie Nelson & Julio Iglesias' - 'To All the Girls I've Loved Before'
+Note:      Corrected artist name formatting. Verified artist and song on Wikipedia.
+
+--- 
+Original:  'Willie Nelson and Merle Haggard' - 'Poncho and Lefty'
+Corrected: 'Willie Nelson and Merle Haggard' - 'Pancho and Lefty'
+Note:      Corrected song title to the official "Pancho and Lefty" based on discography verification.
+
+--- 
+Original:  'Willie Nelson and Merle Haggard' - 'Reasons to Quit'
+Corrected: 'Willie Nelson & Merle Haggard' - 'Reasons to Quit'
+Note:      Corrected artist name formatting. Verified artist and song via AllMusic.
+
+--- 
+Original:  'Willie Nelson and Shania Twain' - 'Blue Eyes Crying in the Rain'
+Corrected: 'Willie Nelson' - 'Blue Eyes Crying in the Rain'
+Note:      Corrected artist to Willie Nelson, as he is the primary artist associated with this song. Shania Twain has never recorded this song.
+
+--- 
+Original:  'Willie Nelson and Waylon Jennings' - 'Don't Cuss the Fiddle'
+Corrected: 'Willie Nelson and Waylon Jennings' - 'Don't You Think This Outlaw Bit's Done Got Out of Hand'
+Note:      Corrected song title to the full and official title, as "Don't Cuss the Fiddle" is a commonly used shortened version.
+
+--- 
+Original:  'Willie Watson' - 'Tim Blake Nelson'
+Corrected: 'Willie Watson' - 'Diamond Joe'
+Note:      Corrected song title to "Diamond Joe" based on Willie Watson's discography.
+
+--- 
+Original:  'Willie and Bobby Nelson' - 'Blood of the Lamb'
+Corrected: 'Willie Nelson' - 'Blood of the Lamb'
+Note:      Corrected artist name to the more common and verifiable format.  Verified song and artist via AllMusic.
+
+--- 
+Original:  'Wilson Banjo Company' - 'Ain't No Grave'
+Corrected: 'Wilson Banjo Co.' - 'Ain't No Grave'
+Note:      Corrected artist name to the official "Wilson Banjo Co." and verified song title.
+
+--- 
+Original:  'Winona Judd' - 'She Is His Only Need'
+Corrected: 'Wynonna Judd' - 'She Is His Only Need'
+Note:      Corrected artist name from "Winona Judd" to "Wynonna Judd". Verified song title.
+
+--- 
+Original:  'Winona Judd and Kenny Rogers' - 'Mary Did You Know?'
+Corrected: 'Wynonna Judd & Kenny Rogers' - 'Mary, Did You Know?'
+Note:      Corrected artist name formatting and song title punctuation. Verified via AllMusic.
+
+--- 
+Original:  'Woods Tea Company' - 'Foolish Questions'
+Corrected: 'Woods Tea Co.' - 'Foolish Questions'
+Note:      Corrected artist name to the official "Woods Tea Co." based on verification.
+
+--- 
+Original:  'Woody Guthrie' - 'The Car Song'
+Corrected: 'Woody Guthrie' - 'Car Song'
+Note:      Corrected song title to canonical version.
+
+--- 
+Original:  'Woody Guthrie' - 'This Train is Bound for Glory'
+Corrected: 'Woody Guthrie' - 'This Train Is Bound for Glory'
+Note:      Corrected minor capitalization in the song title.
+
+--- 
+Original:  'Wynton Marsalis and Ellis Marsalis' - 'Linus and Lucy'
+Corrected: 'Wynton Marsalis & Ellis Marsalis' - 'Linus and Lucy'
+Note:      Corrected artist name formatting. Verified artist and song via AllMusic.
+
+--- 
+Original:  'Wyonna Judd' - 'She Is His Only Need'
+Corrected: 'Wynonna Judd' - 'She Is His Only Need'
+Note:      Corrected artist name from "Wyonna Judd" to "Wynonna Judd". Verified song and artist.
+

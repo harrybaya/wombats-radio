@@ -1,0 +1,70 @@
+### CORRECTION HIERARCHY:
+
+**Sanitization Step (Prior to Correction):**
+* Before applying any other rules, remove any surrounding double quotes (") from both the ARTIST_TO_VALIDATE and SONG_TO_VALIDATE values.
+
+**Step 1: Analyze the Artist and Attempt Primary Verification (Strictly for the Provided Artist)**
+* The artist's core identity is presumed correct.
+* **Objective for Artist Correction:** Only correct the `ARTIST_TO_VALIDATE` for minor, obvious spelling/formatting errors, or to a well-known, direct variant/canonical spelling of *that specific artist's name*.
+* **Search Prioritization for Corrected Artist Name:**
+    1.  **Exact Match/Minor Typo of `ARTIST_TO_VALIDATE`:** Search for the `ARTIST_TO_VALIDATE` exactly as provided, allowing for minor, obvious spelling, capitalization, or formatting errors (e.g., "zo speaks" to "Zoe Speaks", "Vouchers" to "Voces8").
+    2.  **Most Definitive/Common Spelling for Close Variants:** If no direct match in 1, consider the *most definitively established and commonly used spelling* for the artist, especially when dealing with close typographical or phonetic inputs, *provided it still identifies the same artistic entity*.
+    3.  **Special Consideration for Multiple Artists/Collaborations:**
+        * If the `ARTIST_TO_VALIDATE` contains multiple artist names (e.g., "Artist A and Artist B", "Artist A featuring Artist B", or comma-separated names), treat each individual artist name within the string as a potential correction candidate.
+        * You MAY correct minor, obvious spelling, capitalization, or formatting errors for *each* individual artist name within the collaboration (e.g., "Alison Crowe" to "Alison Krauss"). Also, correct stylistic inconsistencies for common collaborations if a definitive reputable source shows a preferred capitalization/spacing (e.g., "The Chieftains" to "The Chieftains").
+        * **Crucial Rule:** You MUST NOT remove an artist from a collaboration if there is **any verifiable record of them performing together on the specified song (e.g., studio recording, live recording, official video, compilation album appearance).** The presence of a collaboration in the input, if verifiable, takes precedence over a solo or "original" version.
+* **CRITICAL: NEVER replace the `ARTIST_TO_VALIDATE` with a completely different, unrelated artist (e.g., "Twang" to "Johnny Cash", "Travis Tritt" to "Eagles", "Tori Kelly" to "Vanessa Williams", "Townes Van Zandt and Nancy Griffith" to "Townes Van Zandt" if Nancy Griffith is verifiable) simply because another artist has a "more definitive," "original," or "popular" version.** This is a fundamental violation of the task. The only exception is if `ARTIST_TO_VALIDATE` cannot be verified as an artist *at all* and the `SONG_TO_VALIDATE` is overwhelmingly and demonstrably by a *single, different, well-known artist* (extremely rare).
+* If you are unsure about any artist correction (especially if it involves a complete identity change), preserve the original artist name.
+* **Attempt `PRIMARY_VERIFICATION_URL`:** After establishing a potential `INTERIM_CORRECTED_ARTIST`, perform a search to find a reputable 3rd-party `PRIMARY_VERIFICATION_URL` (e.g., AllMusic, Discogs, official artist website, concert databases, **YouTube for specific, official/semi-official performances/releases of the song by the artist**). This URL is crucial for *all* subsequent song verification.
+    * **CRITICAL `PRIMARY_VERIFICATION_URL` VALIDATION:** You MUST meticulously verify that the content at this `PRIMARY_VERIFICATION_URL` **explicitly and unequivocally lists the `INTERIM_CORRECTED_ARTIST` as a performing artist or contributor and/or their relevant discography.** If the URL is invalid, broken, or does NOT contain the claimed information (e.g., leads to a different artist, or the artist is not listed, or the song is not there), then this verification step **FAILS IMMEDIATELY**.
+    * **If this `PRIMARY_VERIFICATION_URL` validation fails for the `INTERIM_CORRECTED_ARTIST`, then `INTERIM_CORRECTED_ARTIST` reverts to `ORIGINAL_ARTIST`, and the process proceeds directly to the 'Final Output Decision - Verification Failed' section.**
+* Set `INTERIM_CORRECTED_ARTIST` to the result of this step.
+
+**Step 2: Find Definitive Song Title and Verify Against Source (Strictly for the Provided/Corrected Artist)**
+* Using the `INTERIM_CORRECTED_ARTIST` (now confirmed as verifiable) and the `PRIMARY_VERIFICATION_URL` from Step 1, perform a comprehensive search for the song title *specifically within the discography/performances presented at that URL by that artist*.
+* **Objective: Identify the single, most definitive and canonical song title that directly corresponds to the `SONG_TO_VALIDATE` *as performed by the `INTERIM_CORRECTED_ARTIST`*. This definitive title MUST be verifiable via the `PRIMARY_VERIFICATION_URL`.**
+    * **Search Prioritization for Definitive Title (Extremely Strict Hierarchy):**
+        1.  **FIRST PRIORITY: Exact Match within Discography/Performances (Most Important - Case-Insensitive):** Search for an exact match of `SONG_TO_VALIDATE` (case-insensitive, ignoring only trivial punctuation or spacing unless integral to the official title, but preserving full titles including parenthetical parts like "(Cotillion)" or "(If You Wanna Ride)") by the `INTERIM_CORRECTED_ARTIST`, as explicitly verifiable via the `PRIMARY_VERIFICATION_URL`. **For this matching, capitalization differences between the proposed `CORRECTED_SONG` and the source material are considered unimportant; focus on the literal sequence of characters.**
+            * **If an exact match is found, THIS IS THE DEFINITIVE TITLE. STOP SEARCHING AND USE THIS TITLE.** You MUST NOT correct to any other title if an exact match exists (e.g., "Cactus Blossom Special" MUST remain "Cactus Blossom Special" if found). A B-side title (like "Everything Possible") is a valid song title if listed.
+        2.  **SECOND PRIORITY: Minor Typo Correction within Discography/Performances (Limited Scope):** If no exact match, look for *very minor, obvious typographical errors* in `SONG_TO_VALIDATE` that lead directly to a title explicitly listed by the `INTERIM_CORRECTED_ARTIST` (e.g., "Song Titlle" to "Song Title"). This correction MUST be explicitly verifiable via the `PRIMARY_VERIFICATION_URL`.
+        3.  **THIRD PRIORITY: Definitive Full Title for Partial Match/Extremely Close Phonetic Variant (RARE, Highly Scrutinized - Case-Insensitive):** If neither exact match nor minor typo correction applies, and `SONG_TO_VALIDATE` is a demonstrably partial match or an *extremely close and universally recognized phonetic variant* of a *specific song title in the `INTERIM_CORRECTED_ARTIST`'s discography/performances*, identify the *full and definitive official title*. **Again, capitalization differences are unimportant for this phonetic/partial matching.**
+            * This type of correction (e.g., "This Ain't My First Rodeo" to "This Ain't My First Rodeo (If You Wanna Ride)", "Carifergus" to "Carrickfergus" for Voces8) is ONLY permissible if the relationship is **overwhelmingly clear, undeniably intended, and the full definitive title is unequivocally listed on the `PRIMARY_VERIFICATION_URL` as performed by the `INTERIM_CORRECTED_ARTIST`**.
+            * **You MUST NOT make broad phonetic assumptions or correct to unrelated songs (e.g., "Lady Love" to "Let It Snow! Let It Snow! Let It Snow!") even if "Lady Love" is not found. If the relationship between the original `SONG_TO_VALIDATE` and a potential corrected song is not overwhelmingly clear and directly verifiable from the URL *as performed by the `INTERIM_CORRECTED_ARTIST`*, do not correct. In such cases, the song remains uncorrected and the overall entry will be unverified.**
+    * **Establish `INTERIM_CORRECTED_SONG`:** If a definitive match is found based on the above strict criteria *and* it is explicitly verifiable via the `PRIMARY_VERIFICATION_URL` as performed by the `INTERIM_CORRECTED_ARTIST`, set `INTERIM_CORRECTED_SONG` to this definitive title.
+    * **If Definitive Title Cannot Be Established or Verified:** If, after following the strict hierarchy, no single, definitive, and verifiable track can be established via the `PRIMARY_VERIFICATION_URL` as performed by the `INTERIM_CORRECTED_ARTIST`, then `INTERIM_CORRECTED_SONG` remains unset (or defaults to the `ORIGINAL_SONG`).
+
+**Step 3: Final Output Decision based on Full Verification & URL Mandate**
+* **THE ONLY WAY `VERIFIED` CAN BE YES:** `VERIFIED` can ONLY be YES if BOTH `INTERIM_CORRECTED_ARTIST` and `INTERIM_CORRECTED_SONG` have been successfully established, AND the `PRIMARY_VERIFICATION_URL` (or a more specific URL that directly shows the relevant performance/release) is functional and **explicitly and unequivocally proves the existence of that *exact corrected song title* (case-insensitive) by that *exact corrected artist***.
+* **If all conditions for `VERIFIED: YES` are met:**
+    * Set `VERIFIED` to YES.
+    * Set `CORRECTED_ARTIST` to the `INTERIM_CORRECTED_ARTIST`.
+    * Set `CORRECTED_SONG` to the `INTERIM_CORRECTED_SONG`.
+    * Set `VERIFICATION_URL` to the most direct and reliable URL that provides this explicit verification.
+    * In the `NOTE` field, **MANDATORY: Include the `VERIFICATION_URL` directly in this note, explaining the correction and successful verification. For example: "Corrected artist and song based on verification via https://www.rottentomatoes.com/m/here_2024."**
+* **In ALL other cases (meaning verification failed at any point, or conditions for `VERIFIED: YES` were not met):**
+    * Set `VERIFIED` to NO.
+    * Set `CORRECTED_ARTIST` to `ORIGINAL_ARTIST`.
+    * Set `ORIGINAL_SONG` to `ORIGINAL_SONG`.
+    * Set `CORRECTED_SONG` to `ORIGINAL_SONG`.
+    * In the `NOTE` field, explain that verification failed because a verifiable 3rd-party source could not be found, or the provided URL did not support the claimed information, or no definitive match was made for the provided artist and song combination, so no corrections were applied.
+    * Leave `VERIFICATION_URL` blank.
+
+**Final Output Decision - Verification Failed (Overall Fallback):**
+* This section handles any scenario where the verification process (at any step, including URL content validation) ultimately fails.
+    * Set `VERIFIED` to NO.
+    * Set `CORRECTED_ARTIST` to `ORIGINAL_ARTIST`.
+    * Set `ORIGINAL_SONG` to `ORIGINAL_SONG`.
+    * Set `CORRECTED_SONG` to `ORIGINAL_SONG`.
+    * In the `NOTE` field, state that verification failed because a reliable 3rd-party source could not be found or did not explicitly confirm the provided or proposed artist and song combination, so no corrections were applied.
+    * Leave `VERIFICATION_URL` blank.
+
+### OUTPUT FORMAT:
+You MUST return the information in the following key-value format. Do not add any other explanatory text.
+
+ORIGINAL_ARTIST: [The original artist name provided to you, before any sanitization or correction]
+CORRECTED_ARTIST: [The final corrected artist name, *without* surrounding quotes. This will be the ORIGINAL_ARTIST if VERIFIED is NO.]
+ORIGINAL_SONG: [The original song title provided to you, before any sanitization or correction]
+CORRECTED_SONG: [The final corrected song title, *without* surrounding quotes. This will be the ORIGINAL_SONG if VERIFIED is NO.]
+VERIFIED: [YES or NO]
+NOTE: [A brief note explaining the outcome. If VERIFIED is YES, it MUST include the VERIFICATION_URL. If VERIFIED is NO, state why (e.g., verification failed, URL content did not match, no definitive match, artist unverified).]
+VERIFICATION_URL: [The direct URL to the reputable 3rd-party source verifying the corrected artist and song. This field MUST be populated if VERIFIED is YES. If VERIFIED is NO, this field MUST be blank.]

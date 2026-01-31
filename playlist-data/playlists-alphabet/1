@@ -1,0 +1,325 @@
+import csv
+import re
+import time
+import os
+import json
+import requests
+import openai
+from urllib.parse import urljoin, quote_plus
+from bs4 import BeautifulSoup
+from concurrent.futures import ThreadPoolExecutor, TimeoutError
+
+with open("openai.key", "r") as f:
+    api_key = f.read().strip()
+
+client = openai.OpenAI(api_key=api_key)
+HEADERS = {"User-Agent": "PlaylistVerifier/1.0 (contact: you@example.com)"}
+os.makedirs("logs", exist_ok=True)
+
+CACHE_FILE = "track_cache.json"
+if os.path.exists(CACHE_FILE):
+    with open(CACHE_FILE, "r") as f:
+        cache = json.load(f)
+else:
+    cache = {}
+
+def save_cache():
+    with open(CACHE_FILE, "w") as f:
+        json.dump(cache, f, indent=2)
+
+def cache_key(artist, title):
+    return f"{artist.strip().lower()}|||{title.strip().lower()}"
+
+def simplify_artist_name(artist):
+    parts = re.split(r"\s+(?:feat\.?|featuring|with|and|vs\.?)\s+", artist, flags=re.IGNORECASE)
+    return parts[0].strip()
+
+def log_failed_artist(artist, title, lines):
+    filename = f"logs/{artist} - {title}.log".replace("/", "_")
+    with open(filename, "w") as f:
+        for line in lines:
+            f.write(line + "\n")
+
+def correct_artist_and_song(artist, title):
+    print(f"→ Correcting artist/title: {artist} – {title}")
+    prompt = f"""
+You are an AI language model specializing in music metadata processing. The input artist and song name may have been generated via speech-to-text, so they may include phonetic spellings, mishearings, or near-homophones.
+
+Your task is to suggest the most likely corrected artist name and song title based on common usage, spelling, and phonetic similarity.
+
+Input:
+ARTIST_TO_VALIDATE: {artist}
+SONG_TO_VALIDATE: {title}
+
+Output Format:
+PROPOSED_ARTIST_CANDIDATE: ...
+PROPOSED_SONG_CANDIDATE: ...
+"""
+    completion = client.chat.completions.create(
+        model="gpt-4",
+        messages=[{"role": "user", "content": prompt}],
+        temperature=0
+    )
+    content = completion.choices[0].message.content
+    ca = re.search(r"PROPOSED_ARTIST_CANDIDATE:\s*(.*)", content)
+    ct = re.search(r"PROPOSED_SONG_CANDIDATE:\s*(.*)", content)
+    return (
+        ca.group(1).strip() if ca else artist,
+        ct.group(1).strip() if ct else title
+    )
+
+def gpt_refine_from_url(original_artist, original_title, url, log):
+    print(f"→ Refining from artist site: {url}")
+    prompt = f"""
+I heard a song on the radio. The DJ said something that sounded like the artist name "{original_artist}" and a song title that sounded like "{original_title}". These names may have come from speech-to-text, so they could be phonetically inaccurate.
+
+I believe the correct information about this song is found at the following website:
+{url}
+
+Please tell me:
+- What is the most likely correct artist name?
+- What is the most likely correct song title?
+- What album is that song from?
+
+Only suggest a different song title if it is phonetically similar to the original or clearly a mishearing. Do not substitute a different song by the same artist or album if it does not match the spoken or transcribed name.
+
+Output format:
+CORRECTED_ARTIST: ...
+CORRECTED_TITLE: ...
+ALBUM_NAME: ...
+"""
+    log.append("--- GPT Prompt ---")
+    log.append(prompt.strip())
+    completion = client.chat.completions.create(
+        model="gpt-4",
+        messages=[{"role": "user", "content": prompt}],
+        temperature=0
+    )
+    result = completion.choices[0].message.content.strip()
+    log.append("--- GPT Output ---")
+    log.append(result)
+
+    ca = re.search(r"CORRECTED_ARTIST:\s*(.*)", result)
+    ct = re.search(r"CORRECTED_TITLE:\s*(.*)", result)
+    al = re.search(r"ALBUM_NAME:\s*(.*)", result)
+    return (
+        ca.group(1).strip() if ca else original_artist,
+        ct.group(1).strip() if ct else original_title,
+        al.group(1).strip() if al else ""
+    )
+
+def gpt_get_artist_site(artist):
+    print(f"→ Looking up official site for: {artist}")
+    prompt = f"""
+What is the official website or discography page for the artist "{artist}"?
+Only return a real URL if you are confident it exists.
+Format:
+OFFICIAL_SITE: https://...
+"""
+    try:
+        completion = client.chat.completions.create(
+            model="gpt-4",
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0
+        )
+        match = re.search(r"OFFICIAL_SITE:\s*(https?://\S+)", completion.choices[0].message.content)
+        return match.group(1).strip() if match else ""
+    except Exception as e:
+        print(f"⚠ GPT site lookup failed: {e}")
+        return ""
+
+def gpt_suggest_domains(artist, title):
+    print(f"→ Suggesting fallback domains for: {artist} – {title}")
+    prompt = f"""
+I'm trying to verify a song that I believe is titled "{title}" by "{artist}". These names may be incorrect due to speech-to-text or mishearing.
+
+What websites are most likely to list or verify this track?
+
+Please respond with a list of real domain names (e.g., youtube.com, discogs.com, spotify.com) where this song might appear. Do not make up domains.
+"""
+    completion = client.chat.completions.create(
+        model="gpt-4",
+        messages=[{"role": "user", "content": prompt}],
+        temperature=0
+    )
+    lines = completion.choices[0].message.content.strip().splitlines()
+    return [line.strip().lower() for line in lines if "." in line]
+
+def search_and_verify_on_domains(artist, title, domains, log):
+    print(f"→ Searching fallback domains for: {artist} – {title}")
+    for domain in domains:
+        query = f"site:{domain} {artist} {title}"
+        search_url = f"https://www.google.com/search?q={quote_plus(query)}"
+        try:
+            response = requests.get(search_url, headers=HEADERS, timeout=10)
+            if response.status_code != 200:
+                continue
+            text = response.text.lower()
+            if artist.lower() in text and title.lower() in text:
+                log.append(f"✅ Found match on domain: {domain}")
+                return domain
+            else:
+                log.append(f"Checked domain: {domain} – no match")
+        except Exception as e:
+            log.append(f"Error checking domain {domain}: {e}")
+    return None
+
+def query_musicbrainz(artist, title):
+    print(f"→ Querying MusicBrainz for: {artist} – {title}")
+    query = f'artist:"{artist}" AND recording:"{title}"'
+    url = "https://musicbrainz.org/ws/2/recording/"
+    params = {"query": query, "fmt": "json", "inc": "releases"}
+    try:
+        response = requests.get(url, params=params, headers=HEADERS, timeout=10)
+        time.sleep(1)
+    except Exception:
+        return None
+    if response.status_code != 200:
+        return None
+    data = response.json()
+    best = None
+    releases = []
+    for r in data.get("recordings", []):
+        credited_artist = r["artist-credit"][0]["name"]
+        if credited_artist.lower() != artist.lower():
+            continue
+        if "releases" in r:
+            for rel in r["releases"]:
+                name = rel.get("title")
+                date = rel.get("date", "")
+                releases.append((name, date))
+        if not best:
+            best = r
+    if not best:
+        return None
+    if releases:
+        def release_sort_key(item):
+            name, date = item
+            return (date if date else "9999-99-99", name.lower())
+        selected_name = sorted(releases, key=release_sort_key)[0][0]
+    else:
+        selected_name = ""
+    return {
+        "fixed_artist": best["artist-credit"][0]["name"],
+        "fixed_title": best["title"],
+        "album": selected_name
+    }
+
+def crawl_artist_site_with_timeout(url, artist, title, log, timeout_seconds=30):
+    def crawl():
+        visited = set()
+        queue = [url]
+        keywords = ["discography", "albums", "tracks", "songs", "recordings", "music", "listen"]
+        while queue:
+            current = queue.pop(0)
+            if current in visited:
+                continue
+            visited.add(current)
+            try:
+                resp = requests.get(current, headers=HEADERS, timeout=10)
+            except Exception as e:
+                log.append(f"FAILED to fetch: {current} ({e})")
+                continue
+            log.append(f"FETCHED: {current} (status {resp.status_code})")
+            if resp.status_code != 200:
+                continue
+            text = resp.text
+            if artist.lower() in text.lower() and title.lower() in text.lower():
+                log.append(f"KEYWORDS FOUND on page: {current}")
+                return gpt_refine_from_url(artist, title, current, log)
+            soup = BeautifulSoup(text, "html.parser")
+            for a in soup.find_all("a", href=True):
+                href = a["href"]
+                link_text = a.text.lower()
+                if any(k in link_text for k in keywords) or any(k in href for k in keywords):
+                    full_url = urljoin(current, href)
+                    if full_url not in visited:
+                        queue.append(full_url)
+        return artist, title, ""
+    with ThreadPoolExecutor(max_workers=1) as executor:
+        future = executor.submit(crawl)
+        try:
+            return future.result(timeout=timeout_seconds)
+        except TimeoutError:
+            log.append("❌ Timed out during artist site crawl.")
+            return artist, title, ""
+
+def process_playlist(input_file):
+    base, ext = os.path.splitext(input_file)
+    output_file = f"{base}-fixed{ext}"
+    with open(input_file, "r") as infile, open(output_file, "w", newline="") as outfile:
+        reader = csv.reader(infile, delimiter="\t")
+        writer = csv.writer(outfile, delimiter="\t")
+        writer.writerow(["date", "artist", "song", "album", "comment"])
+        next(reader)
+        for row in reader:
+            if len(row) < 4:
+                print("SKIPPING malformed row:", row)
+                continue
+            date, artist, title, comment = [c.strip() for c in row]
+            key = cache_key(artist, title)
+            print(f"\n🎵 Analyzing: {artist} – {title}")
+            if key in cache:
+                result = cache[key]
+                print(f"✅ Cached: {result['artist']} – {result['title']} [Album: {result['album']}]")
+                writer.writerow([date, result["artist"], result["title"], result["album"], comment])
+                continue
+            corrected_artist, corrected_title = correct_artist_and_song(artist, title)
+            mb = query_musicbrainz(corrected_artist, corrected_title)
+            if not mb:
+                simplified_artist = simplify_artist_name(corrected_artist)
+                if simplified_artist.lower() != corrected_artist.lower():
+                    print(f"→ Retrying MusicBrainz with simplified artist: {simplified_artist}")
+                    mb = query_musicbrainz(simplified_artist, corrected_title)
+            if mb:
+                print(f"✅ Verified: {mb['fixed_artist']} – {mb['fixed_title']}  [Album: {mb['album']}]")
+                writer.writerow([date, mb["fixed_artist"], mb["fixed_title"], mb["album"], comment])
+                cache[key] = {
+                    "artist": mb["fixed_artist"],
+                    "title": mb["fixed_title"],
+                    "album": mb["album"]
+                }
+                continue
+            log = [f"❌ No match: {corrected_artist} – {corrected_title}"]
+            simple_artist = simplify_artist_name(corrected_artist)
+            site = gpt_get_artist_site(simple_artist)
+            log.append(f"↳ Site: {site or 'none'}")
+            if site:
+                new_artist, new_title, album = crawl_artist_site_with_timeout(site, corrected_artist, corrected_title, log)
+                if album:
+                    print(f"🌐 Verified via site: {new_artist} – {new_title} [Album: {album}]")
+                    writer.writerow([date, new_artist, new_title, album, comment])
+                    cache[key] = {
+                        "artist": new_artist,
+                        "title": new_title,
+                        "album": album
+                    }
+                    continue
+                else:
+                    log.append("⚠ GPT returned no album even after successful fetch.")
+            domains = gpt_suggest_domains(corrected_artist, corrected_title)
+            verified_domain = search_and_verify_on_domains(corrected_artist, corrected_title, domains, log)
+            if verified_domain:
+                print(f"🌍 Verified via domain: {corrected_artist} – {corrected_title} [Domain: {verified_domain}]")
+                writer.writerow([date, corrected_artist, corrected_title, "", comment])
+                cache[key] = {
+                    "artist": corrected_artist,
+                    "title": corrected_title,
+                    "album": ""
+                }
+                continue
+            log_failed_artist(corrected_artist, corrected_title, log)
+            writer.writerow([date, corrected_artist, corrected_title, "", comment])
+            cache[key] = {
+                "artist": corrected_artist,
+                "title": corrected_title,
+                "album": ""
+            }
+            print(f"❌ Logged: {corrected_artist} – {corrected_title}")
+    save_cache()
+    print(f"\n✅ Output written to: {output_file}")
+
+if __name__ == "__main__":
+    import sys
+    input_file = sys.argv[1] if len(sys.argv) > 1 else "playlist-Y.tsv"
+    process_playlist(input_file)

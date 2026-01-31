@@ -1,0 +1,15 @@
+--- 
+Original:  'XXXTentacion' - 'Dead Inside'
+Corrected: 'XXXTentacion' - 'SAD!'
+Note:      XXXTentacion did not have a song officially titled "Dead Inside".  He did have a song with similar lyrical themes titled "SAD!" which is likely what was intended.  "Dead Inside" may be an alternate title used by fans, or a misinterpretation of lyrics.
+
+--- 
+Original:  'XXXTentacion' - 'Depression and Obsession'
+Corrected: 'XXXTentacion' - 'Depression & Obsession'
+Note:      Corrected ampersand usage in song title based on Spotify and other official sources.
+
+--- 
+Original:  'XXXTentacion' - 'I Spoke to the Devil in Miami'
+Corrected: 'XXXTentacion' - 'I Spoke to the Devil in Miami, He Said Everything Would Be Fine'
+Note:      Added the official subtitle to the song title for accuracy.
+

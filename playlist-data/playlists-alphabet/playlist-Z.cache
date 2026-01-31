@@ -1,0 +1,152 @@
+{
+  "ZZ Top::Sharp Dressed Man": {
+    "ORIGINAL_ARTIST": "ZZ Top",
+    "ORIGINAL_SONG": "Sharp Dressed Man",
+    "CORRECTED_ARTIST": "ZZ Top",
+    "CORRECTED_SONG": "Sharp Dressed Man",
+    "ALBUM_NAME": "Eliminator",
+    "VERIFIED": "YES",
+    "NOTE": "Verified artist, song, and album based on verification via https://www.allmusic.com/album/eliminator-mw0000192023.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/eliminator-mw0000192023"
+  },
+  "Zac Brown Band::As She's Walking Away": {
+    "ORIGINAL_ARTIST": "Zac Brown Band",
+    "ORIGINAL_SONG": "As She's Walking Away",
+    "CORRECTED_ARTIST": "Zac Brown Band",
+    "CORRECTED_SONG": "As She's Walking Away",
+    "ALBUM_NAME": "You Get What You Give",
+    "VERIFIED": "YES",
+    "NOTE": "The provided artist and song are correct and were verified against the album 'You Get What You Give' via the verification URL. No corrections were necessary. Verification URL: https://www.allmusic.com/album/you-get-what-you-give-mw0002030245",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/you-get-what-you-give-mw0002030245"
+  },
+  "Zac Brown Band::Day for the Dead": {
+    "ORIGINAL_ARTIST": "Zac Brown Band",
+    "ORIGINAL_SONG": "Day for the Dead",
+    "CORRECTED_ARTIST": "Zac Brown Band",
+    "CORRECTED_SONG": "Day for the Dead",
+    "ALBUM_NAME": "Jekyll + Hyde",
+    "VERIFIED": "YES",
+    "NOTE": "No corrections needed. Verified artist, song, and album via https://www.allmusic.com/album/jekyll-hyde-mw0002832345.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/jekyll-hyde-mw0002832345"
+  },
+  "Zac Brown Band featuring Alan Jackson::As She's Walking Away": {
+    "ORIGINAL_ARTIST": "Zac Brown Band featuring Alan Jackson",
+    "ORIGINAL_SONG": "As She's Walking Away",
+    "CORRECTED_ARTIST": "Zac Brown Band featuring Alan Jackson",
+    "CORRECTED_SONG": "As She's Walking Away",
+    "ALBUM_NAME": "You Get What You Give",
+    "VERIFIED": "YES",
+    "NOTE": "The provided artist and song are correct. The album name was identified from a reputable source. Verification via https://www.allmusic.com/album/you-get-what-you-give-mw0002034945.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/you-get-what-you-give-mw0002034945"
+  },
+  "Zager and Evans::In the Year 2525": {
+    "ORIGINAL_ARTIST": "Zager and Evans",
+    "ORIGINAL_SONG": "In the Year 2525",
+    "CORRECTED_ARTIST": "Zager and Evans",
+    "CORRECTED_SONG": "In the Year 2525 (Exordium & Terminus)",
+    "ALBUM_NAME": "2525 (Exordium & Terminus)",
+    "VERIFIED": "YES",
+    "NOTE": "Corrected song title to its full canonical version and identified the album based on verification via https://www.allmusic.com/album/2525-exordium-terminus-mw0000841315.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/2525-exordium-terminus-mw0000841315"
+  },
+  "Zedd::Find You": {
+    "ORIGINAL_ARTIST": "Zedd",
+    "ORIGINAL_SONG": "Find You",
+    "CORRECTED_ARTIST": "Zedd",
+    "CORRECTED_SONG": "Find You",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "AI self-verification failed: The verification fails because the provided VERIFICATION_URL does not support the selected ALBUM_NAME as the earliest release. While the URL confirms the artist and song, it lists the song appearing on \"Clarity [Deluxe Edition]\" with a 2013 release date, which is earlier than the proposed \"Divergent (Original Motion Picture Soundtrack)\" album from 2014. Per the rules, the album with the earliest release date must be prioritized.",
+    "VERIFICATION_URL": ""
+  },
+  "Zo Speaks::Money's Our God": {
+    "ORIGINAL_ARTIST": "Zo Speaks",
+    "ORIGINAL_SONG": "Money's Our God",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Money's Our God",
+    "ALBUM_NAME": "Zoe Speaks",
+    "VERIFIED": "YES",
+    "NOTE": "Corrected artist, song, and album based on verification via https://www.allmusic.com/album/zoe-speaks-mw0000004940.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/zoe-speaks-mw0000004940"
+  },
+  "Zoe Speaks::Angel Wings": {
+    "ORIGINAL_ARTIST": "Zoe Speaks",
+    "ORIGINAL_SONG": "Angel Wings",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Angel Wings",
+    "ALBUM_NAME": "Wings",
+    "VERIFIED": "YES",
+    "NOTE": "Artist, song, and album confirmed as correct based on verification via https://www.allmusic.com/album/wings-mw0002882192.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/wings-mw0002882192"
+  },
+  "Zoe Speaks::Just a Rose": {
+    "ORIGINAL_ARTIST": "Zoe Speaks",
+    "ORIGINAL_SONG": "Just a Rose",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Just a Rose",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "AI self-verification failed: The proposed correction is incorrect. The primary validator claimed that the song 'Just a Rose' by 'Zoe Speaks' could not be verified. However, a simple search confirms the song is track #2 on the artist's 2017 album \"Wings\". This is verifiable on multiple reputable sources, including AllMusic and the artist's official Bandcamp page. The original verification failed erroneously.",
+    "VERIFICATION_URL": ""
+  },
+  "Zoe Speaks::Just a Rose Will Do": {
+    "ORIGINAL_ARTIST": "Zoe Speaks",
+    "ORIGINAL_SONG": "Just a Rose Will Do",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Just a Rose Will Do",
+    "ALBUM_NAME": "Kindred",
+    "VERIFIED": "YES",
+    "NOTE": "Verified artist, song, and album based on verification via https://www.allmusic.com/album/kindred-mw0001099195.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/kindred-mw0001099195"
+  },
+  "Zoe Speaks::Me and the Redbird River": {
+    "ORIGINAL_ARTIST": "Zoe Speaks",
+    "ORIGINAL_SONG": "Me and the Redbird River",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Me and the Redbird River",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "AI self-verification failed: The provided VERIFICATION_URL does not support the proposed correction. While the URL confirms the artist is Zoe Speaks and the album is \"Wings\", the tracklist on that page lists the song as \"Redbird River\", not \"Me and the Redbird River\".",
+    "VERIFICATION_URL": ""
+  },
+  "Zoe Speaks::Money's Our God": {
+    "ORIGINAL_ARTIST": "Zoe Speaks",
+    "ORIGINAL_SONG": "Money's Our God",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Money's Our God",
+    "ALBUM_NAME": "A Little Bit of Something",
+    "VERIFIED": "YES",
+    "NOTE": "The provided artist and song were already correct and have been verified. The album name has been added based on verification via https://zoespeaks.bandcamp.com/album/a-little-bit-of-something.",
+    "VERIFICATION_URL": "https://zoespeaks.bandcamp.com/album/a-little-bit-of-something"
+  },
+  "Zoe Speaks::Summer Flight": {
+    "ORIGINAL_ARTIST": "Zoe Speaks",
+    "ORIGINAL_SONG": "Summer Flight",
+    "CORRECTED_ARTIST": "Zoe Speaks",
+    "CORRECTED_SONG": "Summer Flight",
+    "ALBUM_NAME": "Kindred",
+    "VERIFIED": "YES",
+    "NOTE": "Verified artist and song, and identified album name via AllMusic. https://www.allmusic.com/album/kindred-mw0002552889",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/kindred-mw0002552889"
+  },
+  "Zola Jesus::Skin": {
+    "ORIGINAL_ARTIST": "Zola Jesus",
+    "ORIGINAL_SONG": "Skin",
+    "CORRECTED_ARTIST": "Zola Jesus",
+    "CORRECTED_SONG": "Skin",
+    "ALBUM_NAME": "Vessel",
+    "VERIFIED": "YES",
+    "NOTE": "Verified artist, song, and album based on verification via https://www.discogs.com/master/367343-Zola-Jesus-Vessel. The song appears on multiple releases, and \"Vessel\" was selected as the album based on the earliest release date (August 2011).",
+    "VERIFICATION_URL": "https://www.discogs.com/master/367343-Zola-Jesus-Vessel"
+  },
+  "Zydeco Party Band::Jambalaya": {
+    "ORIGINAL_ARTIST": "Zydeco Party Band",
+    "ORIGINAL_SONG": "Jambalaya",
+    "CORRECTED_ARTIST": "Zydeco Party Band",
+    "CORRECTED_SONG": "Jambalaya (On the Bayou)",
+    "ALBUM_NAME": "The Best of Zydeco",
+    "VERIFIED": "YES",
+    "NOTE": "Corrected song to its full title and identified the earliest album release based on verification via https://www.allmusic.com/album/the-best-of-zydeco-mw0000098491.",
+    "VERIFICATION_URL": "https://www.allmusic.com/album/the-best-of-zydeco-mw0000098491"
+  }
+}

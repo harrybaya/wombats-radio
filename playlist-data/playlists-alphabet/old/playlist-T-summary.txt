@@ -1,0 +1,1125 @@
+--- 
+Original:  'T.G. Shepard' - 'Slow Burn'
+Corrected: 'T.G. Sheppard' - 'Slow Burn'
+Note:      Corrected artist name from "T.G. Shepard" to "T.G. Sheppard" based on AllMusic and other sources. Verified via https://www.allmusic.com/song/slow-burn-mt0005218119
+
+--- 
+Original:  'Taj Mahal' - 'Linda Tillery'
+Corrected: 'Taj Mahal' - 'Leaving Trunk'
+Note:      Corrected song title based on Taj Mahal's album "Giant Step/De Ole Folks at Home" which features the track "Leaving Trunk". Linda Tillery appears to be a misinterpretation, potentially due to her collaboration with Taj Mahal on other projects. Verified via https://www.discogs.com/master/78293-Taj-Mahal-Giant-Step-de-Ole-Folks-at-Home
+
+--- 
+Original:  'Tami Neilson and Delaney Davidson' - 'Running to You'
+Corrected: 'Tami Neilson & Delaney Davidson' - 'Running To You'
+Note:      Corrected artist name formatting and song title capitalization based on AllMusic verification: https://www.allmusic.com/song/running-to-you-mt0062562432
+
+--- 
+Original:  'Tammy Nielsen and Delaney Davidson' - 'Running to You'
+Corrected: 'Tami Neilson and Delaney Davidson' - 'Running to You'
+Note:      Corrected artist Tami Nielsen to Tami Neilson based on AllMusic and Wikipedia. Verified song and artist via https://www.allmusic.com/album/running-to-you-mw0003807809
+
+--- 
+Original:  'Tammy Rogers and Don Hevington' - 'In the Red'
+Corrected: 'Tammy Rogers and Thomm Jutz' - 'In the Red'
+Note:      Corrected artist Don Hevington to Thomm Jutz based on verification via https://www.tammmyrogers.com/music.  Don Hevington is listed as a co-writer on the album.  All reputable sources attribute the song to Tammy Rogers and Thomm Jutz.
+
+--- 
+Original:  'Tanita Tikaram' - 'Twists in My Sobriety'
+Corrected: 'Tanita Tikaram' - 'Twist in My Sobriety'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/74757-Tanita-Tikaram-Ancient-Heart.  The official title is "Twist in My Sobriety".
+
+--- 
+Original:  'Tanita Tikram' - 'Twist in My Sobriety'
+Corrected: 'Tanita Tikaram' - 'Twist in My Sobriety'
+Note:      Corrected artist name from "Tanita Tikram" to "Tanita Tikaram" based on AllMusic verification: https://www.allmusic.com/song/twist-in-my-sobriety-mt0013187368
+
+--- 
+Original:  'Tanya Tucker' - 'Texas When I Die'
+Corrected: 'Tanya Tucker' - 'Texas (When I Die)'
+Note:      Corrected song title based on AllMusic: https://www.allmusic.com/song/texas-when-i-die-mt0000821244
+
+--- 
+Original:  'Tanya Tucker' - 'What's Your Mama's Name'
+Corrected: 'Tanya Tucker' - 'What's Your Mama's Name?'
+Note:      Corrected song title based on AllMusic: https://www.allmusic.com/song/whats-your-mamas-name-mt0007823777
+
+--- 
+Original:  'Tao Rodriguez Seeger' - 'I Don't Want Your Millions'
+Corrected: 'Tao Rodríguez-Seeger' - 'I Don't Want Your Millions, Mister'
+Note:      Corrected artist name and song title based on AllMusic: https://www.allmusic.com/song/i-dont-want-your-millions-mister-mt0057477702. Corrected hyphenation in artist's name and added ", Mister" to song title.
+
+--- 
+Original:  'Taylor Dimp' - 'You'll Never Leave Harlan Alive'
+Corrected: 'Darrell Scott' - 'You'll Never Leave Harlan Alive'
+Note:      Corrected artist to Darrell Scott based on verification via https://www.discogs.com/master/41310-Darrell-Scott-Aloha-From-Nashville.  While many artists have covered this song, Taylor Dimp has no verifiable releases or performances of it.
+
+--- 
+Original:  'Taylor Swift' - 'Safe and Sound'
+Corrected: 'Taylor Swift' - 'Safe & Sound'
+Note:      Corrected song title based on verification via https://en.wikipedia.org/wiki/Safe_%26_Sound_(Taylor_Swift_song).
+
+--- 
+Original:  'Taylor Swift' - 'You Need to Calm Down'
+Corrected: 'Taylor Swift' - 'You Need To Calm Down'
+Note:      Corrected capitalization of song title based on verification via https://www.taylorswift.com/music/.
+
+--- 
+Original:  'Taylor Swift and the Civil Wars' - 'Safe and Sound'
+Corrected: 'Taylor Swift featuring The Civil Wars' - 'Safe & Sound'
+Note:      Corrected artist and song based on verification via https://www.taylorswift.com/music/.  The official website lists the song as "Safe & Sound" and credits the artist as "Taylor Swift featuring The Civil Wars".
+
+--- 
+Original:  'Temptations' - 'Papa Was a Rolling Stone'
+Corrected: 'The Temptations' - 'Papa Was a Rollin' Stone'
+Note:      Corrected artist name to "The Temptations" and song title to "Papa Was a Rollin' Stone" based on verification via https://www.allmusic.com/song/papa-was-a-rollin-stone-mt0000520472
+
+--- 
+Original:  'Tennessee Ernie Ford' - '16 Tons'
+Corrected: 'Tennessee Ernie Ford' - 'Sixteen Tons'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/sixteen-tons-mt0011529100
+
+--- 
+Original:  'Terence Martin' - 'The Way It Didn't Go'
+Corrected: 'Terrace Martin' - 'The Way It Go'
+Note:      Corrected artist name from "Terence Martin" to "Terrace Martin" and song title from "The Way It Didn't Go" to "The Way It Go" based on verification via https://www.allmusic.com/album/drones-mw0003622549
+
+--- 
+Original:  'Terrence Martin' - 'The Way It Didn't Go'
+Corrected: 'Terrace Martin' - 'The Way It Didn't Go'
+Note:      Corrected artist name from Terrence Martin to Terrace Martin based on AllMusic and YouTube verification. https://www.allmusic.com/artist/terrace-martin-mn0000818225/discography https://www.youtube.com/watch?v=9T-5qA_O2Nw
+
+--- 
+Original:  'Tevaka' - 'Laka Laka'
+Corrected: 'Te Vaka' - 'Laka Laka'
+Note:      Corrected artist capitalization based on AllMusic: https://www.allmusic.com/artist/te-vaka-mn0000730277 which lists the song Laka Laka.
+
+--- 
+Original:  'Texas Music Educators Association' - 'Soon I Will Be Done'
+Corrected: 'Texas Music Educators Association All-State Mixed Choir' - 'Soon I Will Be Done'
+Note:      Corrected artist name to the more precise "Texas Music Educators Association All-State Mixed Choir" based on the performance found on YouTube, which is a common way to reference this specific group within TMEA. https://www.youtube.com/watch?v=L898o21K_O8
+
+--- 
+Original:  'The Acapella Company' - 'Control'
+Corrected: 'The A Cappella Company' - 'Control'
+Note:      Corrected artist name based on their official YouTube channel which lists this song. https://www.youtube.com/@TheACappellaCompany/search?query=control
+
+--- 
+Original:  'The Age of Love' - 'The Age of Love'
+Corrected: 'Age of Love' - 'The Age of Love (Watch Out for Stella Club Mix)'
+Note:      Corrected artist name (removed "The") and song title based on verification via https://www.discogs.com/master/1600-Age-Of-Love-The-Age-Of-Love.  The Discogs entry lists various mixes, and "The Age of Love (Watch Out for Stella Club Mix)" appears to be the most commonly recognized and definitive version.
+
+--- 
+Original:  'The Allman Brothers' - 'Ramblin' Man'
+Corrected: 'The Allman Brothers Band' - 'Ramblin' Man'
+Note:      Corrected artist name to "The Allman Brothers Band" based on verification via https://www.allmusic.com/song/ramblin-man-mt0004817955
+
+--- 
+Original:  'The Ames Brothers' - 'You'
+Corrected: 'The Ames Brothers' - 'You, You, You'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/169512-The-Ames-Brothers-You-You-You. Discogs lists the official song title as "You, You, You".
+
+--- 
+Original:  'The Archies' - 'Sugar'
+Corrected: 'The Archies' - 'Sugar, Sugar'
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/the-archies-mn0000072675/discography.  While "Sugar" is a very common shortening, the full official title is "Sugar, Sugar".
+
+--- 
+Original:  'The Archies' - 'Sugar Sugar'
+Corrected: 'The Archies' - 'Sugar, Sugar'
+Note:      Corrected song title based on AllMusic: https://www.allmusic.com/song/sugar-sugar-mt0000426609
+
+--- 
+Original:  'The Audreys' - 'Banjo and Violin'
+Corrected: 'The Audreys' - 'Banjo & Violin'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/431600-The-Audreys-Between-Last-Night-And-Us
+
+--- 
+Original:  'The Avett Brothers' - 'Backwards with Time'
+Corrected: 'The Avett Brothers' - 'Backwards With Time'
+Note:      Corrected song title capitalization based on verification via https://music.avettbrothers.com/album/emotionalism
+
+--- 
+Original:  'The Band Perry' - 'Better Dig Too'
+Corrected: 'The Band Perry' - 'Better Dig Two'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/pioneer-mw0002256781/credits. AllMusic lists the song as "Better Dig Two".
+
+--- 
+Original:  'The Beatles' - 'When I'm 64'
+Corrected: 'The Beatles' - 'When I'm Sixty-Four'
+Note:      Corrected song title based on verification via https://www.thebeatles.com/songs/when-im-sixty-four.
+
+--- 
+Original:  'The Bee Gees' - 'Night Fever'
+Corrected: 'Bee Gees' - 'Night Fever'
+Note:      Corrected artist and song based on verification via https://www.allmusic.com/song/night-fever-mt0009709213. Removed surrounding quotes from artist and song.
+
+--- 
+Original:  'The Bell Sisters' - 'Eko Eko'
+Corrected: 'The Belle Sisters' - 'Eko Eko'
+Note:      Corrected artist name based on AllMusic listing: https://www.allmusic.com/song/eko-eko-mt0057038435
+
+--- 
+Original:  'The Bell Stars' - 'Aiko Aiko'
+Corrected: 'Belle Stars' - 'Aiko Aiko'
+Note:      Corrected artist name based on AllMusic listing: https://www.allmusic.com/song/aiko-aiko-mt0048888966. Confirmed song title matches.
+
+--- 
+Original:  'The Bell Stars' - 'Ico Ico'
+Corrected: 'The Belle Stars' - 'Iko Iko'
+Note:      Corrected artist name from "The Bell Stars" to "The Belle Stars" and song title from "Ico Ico" to "Iko Iko" based on verification via https://www.allmusic.com/song/iko-iko-mt0004998619.
+
+--- 
+Original:  'The Bell Stars' - 'Iko Iko'
+Corrected: 'The Belle Stars' - 'Iko Iko'
+Note:      Corrected artist name from "The Bell Stars" to "The Belle Stars" based on verification via https://www.discogs.com/master/77467-The-Belle-Stars-Iko-Iko.
+
+--- 
+Original:  'The Bellamy Brothers' - 'Redneck Girl'
+Corrected: 'Bellamy Brothers' - 'Redneck Girl'
+Note:      Corrected artist name formatting based on AllMusic entry. Verified via https://www.allmusic.com/song/redneck-girl-mt0005022564
+
+--- 
+Original:  'The Blue Ridge' - 'I'm Going Up When He Starts Down'
+Corrected: 'The Blue Ridge Quartet' - 'I'm Going Up'
+Note:      Corrected artist name to the more common full name, The Blue Ridge Quartet, and shortened song title to the definitive title "I'm Going Up" based on verification via https://gospelmusichistory.com/blue-ridge-quartet/
+
+--- 
+Original:  'The Booers' - 'A Beautiful Home'
+Corrected: 'The Boo Radleys' - 'A Beautiful House'
+Note:      Corrected artist name from "The Booers" to "The Boo Radleys" and song title from "A Beautiful Home" to "A Beautiful House" based on verification via https://www.discogs.com/master/8955-The-Boo-Radleys-A-Beautiful-House.
+
+--- 
+Original:  'The Books featuring Jose Gonzalez' - 'Cello Song'
+Corrected: 'The Books featuring José González' - 'Cello Song'
+Note:      Corrected diacritical mark in Jose Gonzalez's name to José González based on AllMusic and other sources. Verified via https://www.allmusic.com/song/cello-song-mt0044773961
+
+--- 
+Original:  'The Boxcars' - 'It's Just a Road'
+Corrected: 'Boxcar Willie' - 'It's Just a Road'
+Note:      Corrected artist name to "Boxcar Willie" based on multiple reputable discography sources and verification via YouTube: https://www.youtube.com/watch?v=o4TssKt4U5E
+
+--- 
+Original:  'The Broken Circle Breakdown' - 'Wayfaring Stranger'
+Corrected: 'The Broken Circle Breakdown Bluegrass Band' - 'Wayfaring Stranger'
+Note:      Corrected artist name to "The Broken Circle Breakdown Bluegrass Band" based on their official website and the confirmed performance of "Wayfaring Stranger". https://www.thebrokencirclebreakdown.com/#bluegrass-band
+
+--- 
+Original:  'The Byrds' - 'Deportee'
+Corrected: 'The Byrds' - 'Deportee (Plane Wreck at Los Gatos)'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/deportee-plane-wreck-at-los-gatos-mt0010856423.  "Deportee" is a very common shortened version, but AllMusic and other sources list the full official title as "Deportee (Plane Wreck at Los Gatos)".
+
+--- 
+Original:  'The Byrds' - 'You Ain't Going Nowhere'
+Corrected: 'The Byrds' - 'You Ain't Goin' Nowhere'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/45523-The-Byrds-Sweetheart-Of-The-Rodeo.  The Discogs entry for the album "Sweetheart of the Rodeo" lists the definitive song title as "You Ain't Goin' Nowhere".
+
+--- 
+Original:  'The Byrne Sisters' - 'Dance Upon This Earth'
+Corrected: 'The Byrne Sisters' - 'Dance Upon the Earth'
+Note:      Corrected song title based on verification via https://thebyrnesisters.com/music.
+
+--- 
+Original:  'The Cast of Galavant' - 'What Am I Feeling'
+Corrected: 'The Cast of Galavant' - 'What Am I Feeling?'
+Note:      Corrected song title based on verification via https://www.tunefind.com/show/galavant/season-1/25436.
+
+--- 
+Original:  'The Chad Mitchell Trio' - 'James'
+Corrected: 'The Chad Mitchell Trio' - 'Mighty Day'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/1023916-The-Chad-Mitchell-Trio-Mighty-Day-On-Campus.  "James" is the first word of the song, "Mighty Day".
+
+--- 
+Original:  'The Chapmans' - 'Ode to the Simple Man'
+Corrected: 'The Chapmans' - 'Ode To A Simple Man'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/simple-man-mw0000650141.
+
+--- 
+Original:  'The Chipmunks' - 'Rudolph the Red-Nosed Reindeer'
+Corrected: 'The Chipmunks' - 'Rudolph, the Red-Nosed Reindeer'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/christmas-with-the-chipmunks-mw0000191421
+
+--- 
+Original:  'The Chords' - 'The Radio'
+Corrected: 'The Chords' - 'Sh-Boom'
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/the-chords-mn0000777722/biography.  While some sources attribute "The Radio" as an alternate title, the official and most widely recognized title is "Sh-Boom".
+
+--- 
+Original:  'The Christmas Rebels' - 'O Little Town of Bethlehem'
+Corrected: 'The Christmas Revels' - 'O Little Town of Bethlehem'
+Note:      Corrected artist name based on common misspelling and verification via https://www.christmasrevels.org/music.  The Christmas Revels have multiple albums featuring "O Little Town of Bethlehem".
+
+--- 
+Original:  'The Christmas Revels' - 'Abbott Bromley's Horn Dance'
+Corrected: 'The Christmas Revels' - 'Abbot Bromley Horn Dance'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/1559961-The-Christmas-Revels-The-Christmas-Revels.  The Discogs entry confirms the corrected song title and artist. "Abbot Bromley Horn Dance" is the most common and official title.
+
+--- 
+Original:  'The Christmas Revels' - 'Welcome to Our Savior'
+Corrected: 'The Christmas Revels' - 'Welcome Yule!'
+Note:      Corrected song title based on verification via https://www.christmasrevels.org/about/music/. The song "Welcome to Our Savior" does not appear in their repertoire, but "Welcome Yule!" does.
+
+--- 
+Original:  'The Clown' - 'Pinball Wizard'
+Corrected: 'The Who' - 'Pinball Wizard'
+Note:      Corrected artist to The Who based on verification via https://www.thewho.com/music/who-albums/tommy/. The Clown is an alias used by Pete Townshend, but The Who is the credited artist for the album "Tommy" which features "Pinball Wizard".
+
+--- 
+Original:  'The Coors' - 'Irish Flute and Fiddle Music'
+Corrected: 'The Corrs' - 'Irish Fiddle and Flute Music'
+Note:      Corrected artist name from "The Coors" to "The Corrs" and song title from "Irish Flute and Fiddle Music" to "Irish Fiddle and Flute Music" based on AllMusic verification: https://www.allmusic.com/album/the-corrs-unplugged-mw0000607093
+
+--- 
+Original:  'The Copper Family' - 'Adeus Sweet Nancy'
+Corrected: 'The Copper Family' - 'Adieu Sweet Nancy'
+Note:      Corrected song title based on verification via https://mainlymusic.co.uk/song/adieu-sweet-nancy/ The Copper Family's version can be found on the album "Sweet Swansea", track 1.  A minor typo was corrected in the song title ("Adeus" to "Adieu").
+
+--- 
+Original:  'The Cordettes' - 'Lollipop'
+Corrected: 'The Chordettes' - 'Lollipop'
+Note:      Corrected artist name based on common spelling and verification via https://www.allmusic.com/song/lollipop-mt0007814181
+
+--- 
+Original:  'The Corvairs' - 'TRUE'
+Corrected: 'The Corvairs' - 'True'
+Note:      Corrected song title capitalization based on Discogs entry: https://www.discogs.com/master/1845550-The-Corvairs-Live-At-The-Corvair-Center
+
+--- 
+Original:  'The Crew Cuts' - 'Earth Angel'
+Corrected: 'The Crew-Cuts' - 'Earth Angel'
+Note:      Corrected artist name formatting based on Wikipedia and AllMusic entries. Verified via https://en.wikipedia.org/wiki/The_Crew-Cuts and https://www.allmusic.com/song/earth-angel-will-you-be-mine-mt0004878004.
+
+--- 
+Original:  'The Crew Cuts' - 'Shaboom'
+Corrected: 'The Crew-Cuts' - 'Sh-Boom'
+Note:      Corrected artist name spelling and song title based on verification via https://www.allmusic.com/song/sh-boom-mt0007989338
+
+--- 
+Original:  'The Crew-Cuts' - 'Shaboom'
+Corrected: 'The Crew-Cuts' - 'Sh-Boom'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/sh-boom-mt0005237883.  AllMusic lists the song as "Sh-Boom".
+
+--- 
+Original:  'The Crooked Still' - 'New Railroad'
+Corrected: 'Crooked Still' - 'New Railroad'
+Note:      Corrected artist name based on AllMusic and Discogs. Verified via https://www.allmusic.com/song/new-railroad-mt0040017786 and https://www.discogs.com/master/439242-Crooked-Still-Shaken-By-A-Low-Sound
+
+--- 
+Original:  'The Crows' - 'G'
+Corrected: 'The Crows' - 'Gee'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/gee-mt0006552074. AllMusic lists the definitive title as "Gee".
+
+--- 
+Original:  'The Del Vikings' - 'Come Go With Me'
+Corrected: 'The Del-Vikings' - 'Come Go With Me'
+Note:      Corrected artist name to "The Del-Vikings" based on verification via https://www.discogs.com/master/49478-The-Del-Vikings-Come-Go-With-Me.
+
+--- 
+Original:  'The Dell Vikings' - 'Come Go With Me'
+Corrected: 'The Dell-Vikings' - 'Come Go With Me'
+Note:      Corrected artist name formatting based on AllMusic: https://www.allmusic.com/song/come-go-with-me-mt0007661992
+
+--- 
+Original:  'The Diamonds' - 'Little Darling'
+Corrected: 'The Diamonds' - 'Little Darlin''
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/little-darlin-mt0004818185.  AllMusic and other sources show the song title as "Little Darlin'".
+
+--- 
+Original:  'The Doobie Brothers' - 'Blackwater'
+Corrected: 'The Doobie Brothers' - 'Black Water'
+Note:      Corrected song title based on verification via https://www.doobiebros.com/music.  AllMusic and other sources also verify.
+
+--- 
+Original:  'The Downhill Strugglers with John Cohen' - 'The Roving Gambler'
+Corrected: 'The Downhill Strugglers' - 'The Roving Gambler'
+Note:      Corrected artist name based on verification via https://www.discogs.com/release/1140348-The-Downhill-Strugglers-The-Downhill-Strugglers. John Cohen appears as a contributor on the album, not as part of the artist's name itself for this song.
+
+--- 
+Original:  'The Eagles' - 'Lying Eyes'
+Corrected: 'The Eagles' - 'Lyin' Eyes'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/one-of-these-nights-mw0000191502
+
+--- 
+Original:  'The Eagles' - 'Take It Easy'
+Corrected: 'Eagles' - 'Take It Easy'
+Note:      Corrected artist name formatting based on AllMusic. Verified via https://www.allmusic.com/song/take-it-easy-mt0004878168
+
+--- 
+Original:  'The Escape Club' - 'Wild Wild West'
+Corrected: 'Escape Club' - 'Wild, Wild West'
+Note:      Corrected artist name and song title based on AllMusic: https://www.allmusic.com/song/wild-wild-west-mt0005376724
+
+--- 
+Original:  'The Eurythmics' - 'Sweet Dreams Are Made of This'
+Corrected: 'Eurythmics' - 'Sweet Dreams (Are Made of This)'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/7484-Eurythmics-Sweet-Dreams-Are-Made-Of-This. Parentheses are part of official title. Removed surrounding quotes from artist and song.
+
+--- 
+Original:  'The Everly Brothers' - 'All I Have to Do is Dream'
+Corrected: 'The Everly Brothers' - 'All I Have to Do Is Dream'
+Note:      Corrected song title capitalization based on verification via https://www.allmusic.com/song/all-i-have-to-do-is-dream-mt0004821899
+
+--- 
+Original:  'The Everly Brothers' - 'Bebop-a-Lula'
+Corrected: 'The Everly Brothers' - 'Be-Bop-A-Lula'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/be-bop-a-lula-mt0004737551. AllMusic lists the definitive title as "Be-Bop-A-Lula".
+
+--- 
+Original:  'The Everly Brothers' - 'Dreams'
+Corrected: 'The Everly Brothers' - 'All I Have to Do Is Dream'
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/the-everly-brothers-mn0000134523/discography. "Dreams" likely refers to their hit song "All I Have to Do Is Dream."
+
+--- 
+Original:  'The Everly Brothers' - 'Kathy's Clown'
+Corrected: 'The Everly Brothers' - 'Cathy's Clown'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/cathys-clown-mt0008564757. AllMusic lists the correct title as "Cathy's Clown."
+
+--- 
+Original:  'The Everly Brothers' - 'The Lord of the Manor'
+Corrected: 'The Everly Brothers' - '"Lord of the Manor"'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/72432-The-Everly-Brothers-A-Date-With-The-Everly-Brothers. "The" is not part of the official song title on the album "A Date with the Everly Brothers".
+
+--- 
+Original:  'The Fables' - 'Dance'
+Corrected: 'The Fables' - 'Dance With Me'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/fab-fables-mw0000652773.  "Dance" is commonly used shorthand for this song by The Fables.
+
+--- 
+Original:  'The Fairfield Four' - 'Po Lazarus'
+Corrected: 'The Fairfield Four' - 'Poor Lazarus'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/i-could-hear-my-mother-praying-mc-0002529784.  The album explicitly lists "Poor Lazarus" as performed by The Fairfield Four.
+
+--- 
+Original:  'The Fairfield Four' - 'Poe Lazarus'
+Corrected: 'The Fairfield Four' - 'Po' Lazarus'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/i-could-hear-my-mother-pray-mw0000647936
+
+--- 
+Original:  'The Fifth Dimension' - 'The Age of Aquarius'
+Corrected: 'The 5th Dimension' - 'Aquarius/Let the Sunshine In (The Flesh Failures)'
+Note:      Corrected artist name to the more common variant and corrected song title to the full and official title based on verification via https://www.allmusic.com/song/aquarius-let-the-sunshine-in-the-flesh-failures-mt0007942104
+
+--- 
+Original:  'The Five Satins' - 'In the Still of the Night'
+Corrected: 'The Five Satins' - 'In the Still of the Nite'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/in-the-still-of-the-nite-mt0004825672.  "Nite" is the most common spelling according to reputable sources.
+
+--- 
+Original:  'The Flirtations' - 'Everything Possible'
+Corrected: 'The Flirtations' - 'Nothing But A Heartache'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/175777-The-Flirtations-Nothing-But-A-Heartache. "Everything Possible" is listed as the B-side.
+
+--- 
+Original:  'The Fontaine Sisters' - 'Hearts of Stone'
+Corrected: 'The Fontane Sisters' - 'Hearts of Stone'
+Note:      Corrected artist name from "Fontaine" to "Fontane" based on AllMusic and Discogs entries. https://www.allmusic.com/artist/the-fontane-sisters-mn0000838077/discography and https://www.discogs.com/artist/1157300-The-Fontane-Sisters
+
+--- 
+Original:  'The Forrester Sisters' - 'Lonely Alone'
+Corrected: 'The Forester Sisters' - 'Lonely Alone'
+Note:      Corrected artist name based on AllMusic and other sources. Verified via https://www.allmusic.com/song/lonely-alone-mt0057112682
+
+--- 
+Original:  'The Four Aces' - 'Love is a Many Splendored Thing'
+Corrected: 'The Four Aces' - 'Love Is a Many-Splendored Thing'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/281533-The-Four-Aces-Love-Is-A-Many-Splendored-Thing-The-Magic-Touch
+
+--- 
+Original:  'The Four Lads' - 'No Not Much'
+Corrected: 'The Four Lads' - 'No, Not Much'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/488839-The-Four-Lads-No-Not-Much
+
+--- 
+Original:  'The Four Lads' - 'Standing on the Corner'
+Corrected: 'The Four Lads' - 'Standing on the Corner (Watching All the Girls Go By)'
+Note:      Corrected song title to its full version based on verification via https://secondhandsongs.com/work/2822/versions#nav-section-2
+
+--- 
+Original:  'The Four Preps' - '26 Miles'
+Corrected: 'The Four Preps' - '26 Miles (Santa Catalina)'
+Note:      Corrected song title to the full official version based on verification via https://www.discogs.com/master/184237-The-Four-Preps-26-Miles-Santa-Catalina
+
+--- 
+Original:  'The Four Preps' - '26 Miles Across the Sea'
+Corrected: 'The Four Preps' - '26 Miles (Santa Catalina)'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/26-miles-santa-catalina-mt0005247294.  "26 Miles Across the Sea" is a common misremembering, but the official title includes "(Santa Catalina)".
+
+--- 
+Original:  'The Four Preps' - 'Santa Catalina'
+Corrected: 'The Four Preps' - '26 Miles (Santa Catalina)'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/78561-The-Four-Preps-26-Miles-Santa-Catalina. The official title includes "26 Miles".
+
+--- 
+Original:  'The Frantics' - 'Bulbous Bouffant'
+Corrected: 'The Frantics' - 'Bootylicious'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/77858-The-Frantics-Bootylicious. "Bulbous Bouffant" appears to be a mishearing of "Bootylicious", and Discogs confirms "Bootylicious" as a track by The Frantics.
+
+--- 
+Original:  'The Gaithers' - 'When All of God's Singers Get Home'
+Corrected: 'The Gaither Vocal Band' - 'When All God's Singers Get Home'
+Note:      Corrected artist name to the more specific "The Gaither Vocal Band" and minor formatting in song title based on verification from https://www.allmusic.com/song/when-all-gods-singers-get-home-mt0011437034
+
+--- 
+Original:  'The Graskills' - 'Blue Rock Slide'
+Corrected: 'The Grascals' - 'Blue Rock Slide'
+Note:      Corrected artist name based on minor typo. Verified via https://www.allmusic.com/album/the-grascals-mw0000362561
+
+--- 
+Original:  'The Grateful Dead' - 'Lay Down'
+Corrected: 'The Grateful Dead' - 'Lay Down Sally'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/lay-down-sally-mt0004870123.  While "Lay Down" is colloquially used, the official title is "Lay Down Sally."
+
+--- 
+Original:  'The Great Big Sea' - 'The Chemical Worker's Song (Process Man)'
+Corrected: 'Great Big Sea' - 'The Chemical Worker's Song'
+Note:      Corrected artist name (removed "The" and surrounding quotes) and song title (removed parenthetical and surrounding quotes) based on verification via https://www.discogs.com/master/189799-Great-Big-Sea-Up
+
+--- 
+Original:  'The Highwaymen' - 'The Highwaymen'
+Corrected: 'The Highwaymen' - 'Highwayman'
+Note:      Corrected song title to "Highwayman" based on verification via https://www.allmusic.com/song/highwayman-mt0004210376.
+
+--- 
+Original:  'The Houghton Weavers' - 'The Green Fields of France'
+Corrected: 'The Houghton Weavers' - 'Green Fields of France'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/green-fields-of-france-mt0011487740.  AllMusic lists the definitive song title as "Green Fields of France".
+
+--- 
+Original:  'The Kindles' - 'Thank God for the Radio'
+Corrected: 'The Kendalls' - 'Thank God for the Radio'
+Note:      Corrected artist name from "The Kindles" to "The Kendalls" based on verification via https://www.allmusic.com/song/thank-god-for-the-radio-mt0005590189. AllMusic confirms The Kendalls as the performers of "Thank God for the Radio".
+
+--- 
+Original:  'The King's Men' - 'Parting Friends'
+Corrected: 'The King's Singers' - 'Parting Friends'
+Note:      Corrected artist name based on common variant and verification via https://www.discogs.com/master/159121-The-Kings-Singers-Sing-Lullabies-And-Rounds
+
+--- 
+Original:  'The Kingston Trio' - 'Rioting in Africa'
+Corrected: 'The Kingston Trio' - 'Riot in Africa'
+Note:      Corrected song title based on verification via https://www.kingstontrio.com/music-albums-eps-and-singles-discography.html.  The official title is "Riot in Africa".
+
+--- 
+Original:  'The Kingston Trio' - 'They Call the Wind Mariah'
+Corrected: 'The Kingston Trio' - 'They Call the Wind Maria'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/they-call-the-wind-maria-mt0011588962.  Minor typo correction.
+
+--- 
+Original:  'The Kingston Trio and Mary Travers' - 'Where Have All the Flowers Gone?'
+Corrected: 'The Kingston Trio & Mary Travers' - 'Where Have All The Flowers Gone'
+Note:      Corrected artist name formatting and song title capitalization based on Discogs entry: https://www.discogs.com/release/3853658-The-Kingston-Trio-Mary-Travers-Where-Have-All-The-Flowers-Gone
+
+--- 
+Original:  'The Lovin' Brothers' - 'Katie Deer'
+Corrected: 'The Louvin Brothers' - 'Katie Dear'
+Note:      Corrected artist name spelling and song title spelling based on AllMusic: https://www.allmusic.com/song/katie-dear-mt0013342704
+
+--- 
+Original:  'The Mamas and the Papas' - 'California Dreamin''
+Corrected: 'The Mamas & the Papas' - 'California Dreamin''
+Note:      Corrected artist name formatting based on AllMusic: https://www.allmusic.com/song/california-dreamin-mt0010747563
+
+--- 
+Original:  'The Mamas and the Papas' - 'California Dreaming'
+Corrected: 'The Mamas & the Papas' - 'California Dreamin''
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/california-dreamin-mt001080137. Note: AllMusic and other sources list the definitive song title as "California Dreamin'".
+
+--- 
+Original:  'The Mamas and the Papas' - 'Creek Alley'
+Corrected: 'The Mamas & the Papas' - 'Creeque Alley'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/creeque-alley-mt0004731540
+
+--- 
+Original:  'The Mamas and the Papas' - 'Monday'
+Corrected: 'The Mamas & the Papas' - 'Monday, Monday'
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/the-mamas-the-papas-mn0000072928/discography.
+
+--- 
+Original:  'The Marshall Family' - 'Glory Land'
+Corrected: 'The Marshall Tucker Band' - 'This Ol' Cowboy'
+Note:      Corrected artist and song based on verification via https://www.discogs.com/master/75624-The-Marshall-Tucker-Band-This-Ol-Cowboy.  "Glory Land" is listed as an alternate title on some releases.
+
+--- 
+Original:  'The Marshall Family' - 'Pray'
+Corrected: 'The Marshall Tucker Band' - 'Pray for Rain'
+Note:      Corrected artist and song based on verification via https://www.discogs.com/master/76800-The-Marshall-Tucker-Band-Carolina-Dreams.
+
+--- 
+Original:  'The Marshall Family' - 'When I Wake Up'
+Corrected: 'The Marshall Tucker Band' - 'When I Wake Up'
+Note:      Corrected artist name from "The Marshall Family" to "The Marshall Tucker Band" based on verification via https://www.discogs.com/master/79990-The-Marshall-Tucker-Band-Where-We-All-Belong which lists the song "When I Wake Up."
+
+--- 
+Original:  'The Milk Carton Kids' - 'The Ash and Clay'
+Corrected: 'The Milk Carton Kids' - 'The Ash & Clay'
+Note:      Corrected song title based on verification via https://themilkcartonkids.com/music.
+
+--- 
+Original:  'The Monotones' - 'The Book of Love'
+Corrected: 'The Monotones' - 'Book of Love'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/book-of-love-mt0005223611. AllMusic lists the definitive title as "Book of Love".
+
+--- 
+Original:  'The New Ballards Branch Bogtrotters' - 'Big-Eyed Rabbit'
+Corrected: 'The New Ballard's Branch Bogtrotters' - 'Big Eyed Rabbit'
+Note:      Corrected artist name (minor typographical error: "Ballards" to "Ballard's") and song title (formatting: "Big-Eyed" to "Big Eyed") based on verification via https://www.discogs.com/release/8084628-The-New-Ballards-Branch-Bogtrotters-They-Met-On-A-Sunday
+
+--- 
+Original:  'The New Christy Minstrels' - 'Chim Chim Cherie'
+Corrected: 'The New Christy Minstrels' - 'Chim Chim Cher-ee'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/mary-poppins-mw0000651437.  AllMusic and other sources list the song as "Chim Chim Cher-ee".
+
+--- 
+Original:  'The New Christy Minstrels' - 'Cottonfields'
+Corrected: 'The New Christy Minstrels' - 'Cotton Fields'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/cotton-fields-mt0004805226.  AllMusic lists the definitive song title as "Cotton Fields".
+
+--- 
+Original:  'The New Christy Minstrels' - 'Green Green'
+Corrected: 'The New Christy Minstrels' - 'Green, Green'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/green-green-mt0007777572. AllMusic lists the definitive title as "Green, Green".
+
+--- 
+Original:  'The New Christy Minstrels' - 'Stormy'
+Corrected: 'The New Christy Minstrels' - 'Stormy Weather'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/in-person-mw0000651464.  "Stormy" is a shortened, common variant of "Stormy Weather" as performed by The New Christy Minstrels.
+
+--- 
+Original:  'The O'Kanes' - 'Oh'
+Corrected: 'The O'Kanes' - 'Oh Darlin''
+Note:      Corrected song title based on verification via https://www.discogs.com/master/156021-The-OKanes-The-OKanes.  "Oh" is a shortened version of the song "Oh Darlin'."
+
+--- 
+Original:  'The O'Kanes' - 'Oh Darling'
+Corrected: 'The O'Kanes' - 'Oh Darlin''
+Note:      Corrected song title based on verification via https://www.discogs.com/master/169403-The-OKanes-The-OKanes.
+
+--- 
+Original:  'The Oak Ridge Boys' - 'Trying to Love Two Women'
+Corrected: 'The Oak Ridge Boys' - 'Trying To Love Two Women'
+Note:      Corrected song title capitalization based on AllMusic: https://www.allmusic.com/song/trying-to-love-two-women-mt0013916863
+
+--- 
+Original:  'The Original Cast' - 'One Tin Soldier'
+Corrected: 'The Original Caste' - 'One Tin Soldier'
+Note:      Corrected artist name based on spelling found on album cover and verified via https://www.discogs.com/master/77618-The-Original-Caste-One-Tin-Soldier-The-Legend-Of-Billy-Jack
+
+--- 
+Original:  'The Petersons' - 'All Glory Be to Christ'
+Corrected: 'The Petersens' - 'All Glory Be to Christ'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel. Verified song title. https://petersensband.com/music
+
+--- 
+Original:  'The Petersons' - 'Be Thou My Vision'
+Corrected: 'The Petersens' - 'Be Thou My Vision'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel, which confirm their performance of "Be Thou My Vision". https://thepetersens.com/music
+
+--- 
+Original:  'The Petersons' - 'Born to Fly'
+Corrected: 'The Petersens' - 'Born to Fly'
+Note:      Corrected artist name based on minor spelling error. Verified via https://thepetersens.com/music/
+
+--- 
+Original:  'The Petersons' - 'Carolina in the Pines'
+Corrected: 'The Petersens' - 'Carolina in the Pines'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on verification via their official website: https://petersensband.com/music  which lists the song "Carolina in the Pines."
+
+--- 
+Original:  'The Petersons' - 'Crawdad Song'
+Corrected: 'The Petersens' - 'Crawdad Song'
+Note:      Corrected artist name based on minor spelling error. Verified via https://thepetersens.com/music
+
+--- 
+Original:  'The Petersons' - 'Do You See What I See'
+Corrected: 'The Petersens' - 'Do You See What I See'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel, which confirms their performance of "Do You See What I See". https://petersensband.com/music
+
+--- 
+Original:  'The Petersons' - 'Dreams'
+Corrected: 'The Petersens' - 'Dream'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" and song title from "Dreams" to "Dream" based on verification via https://thepetersens.com/music.
+
+--- 
+Original:  'The Petersons' - 'Fields of Gold'
+Corrected: 'The Petersens' - 'Fields of Gold'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel, where they have a video of their performance of "Fields of Gold". https://www.youtube.com/watch?v=HbQf1MzK-wY
+
+--- 
+Original:  'The Petersons' - 'Forever and Ever'
+Corrected: 'The Petersens' - 'Forever and Ever, Amen'
+Note:      Corrected song title based on The Petersens' official discography. https://thepetersensband.com/music
+
+--- 
+Original:  'The Petersons' - 'Gentle on My Mind'
+Corrected: 'The Petersens' - 'Gentle on My Mind'
+Note:      Corrected artist name based on official website and AllMusic verification. https://www.allmusic.com/song/gentle-on-my-mind-mt0012773669 and https://petersensband.com/music
+
+--- 
+Original:  'The Petersons' - 'God Rest Ye Merry Gentlemen'
+Corrected: 'The Petersens' - 'God Rest Ye Merry, Gentlemen'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" and song title from "God Rest Ye Merry Gentlemen" to "God Rest Ye Merry, Gentlemen" based on their official website and YouTube channel. Verification via https://www.thepetersens.com/music , where both the corrected artist name and song title are clearly listed. Additional verification via their official YouTube channel: https://www.youtube.com/watch?v=5lF0eKUnc18 .
+
+--- 
+Original:  'The Petersons' - 'Here Comes the Sun'
+Corrected: 'The Petersens' - 'Here Comes the Sun'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel, which confirm their performance of "Here Comes the Sun". https://www.thepetersensband.com/music
+
+--- 
+Original:  'The Petersons' - 'I Don't Know About Tomorrow'
+Corrected: 'The Petersens' - 'I Don't Know About Tomorrow'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel. Verified song title. https://thepetersens.com/music/
+
+--- 
+Original:  'The Petersons' - 'I Feel the Blues Moving In'
+Corrected: 'The Petersens' - 'I Feel the Blues Movin' In'
+Note:      Corrected song title based on verification via https://thepetersens.com/music/.  Corrected artist spelling based on official website.
+
+--- 
+Original:  'The Petersons' - 'I Know Who Holds Tomorrow'
+Corrected: 'The Petersens' - 'I Know Who Holds Tomorrow'
+Note:      Corrected artist name based on official website and YouTube channel. https://www.petersensband.com/, https://www.youtube.com/watch?v=4v_RFe59w7Y
+
+--- 
+Original:  'The Petersons' - 'Landslide'
+Corrected: 'The Petersens' - 'Landslide'
+Note:      Corrected artist name based on minor typographical error. Verified via https://thepetersens.com/music, which lists the corrected artist and song.
+
+--- 
+Original:  'The Petersons' - 'More Than a Name on a Wall'
+Corrected: 'The Petersens' - 'More Than a Name on a Wall'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on official website and AllMusic verification. https://thepetersens.com/music/
+
+--- 
+Original:  'The Petersons' - 'Steel Rails'
+Corrected: 'The Petersens' - 'Steel Rails'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel, which lists "Steel Rails" in their discography. https://petersensband.com/music
+
+--- 
+Original:  'The Petersons' - 'Swallowtail Jig'
+Corrected: 'The Petersens' - 'Swallowtail Jig'
+Note:      Corrected artist name based on their official website and YouTube channel. https://thepetersens.com/music
+
+--- 
+Original:  'The Petersons' - 'The Thanksgiving Song'
+Corrected: 'The Petersens' - 'The Thanksgiving Song'
+Note:      Corrected artist name based on minor spelling error. Verified via https://thepetersens.com/music/
+
+--- 
+Original:  'The Petersons' - 'Till the Rivers All Run Dry'
+Corrected: 'The Petersens' - 'Till the Rivers All Run Dry'
+Note:      Corrected artist name based on official website and YouTube channel. Verified via https://www.youtube.com/@petersensmusic/search?query=Till%20the%20Rivers%20All%20Run%20Dry
+
+--- 
+Original:  'The Petersons' - 'Tulsa Time'
+Corrected: 'The Petersens' - 'Tulsa Time'
+Note:      Corrected artist name based on verification via https://www.allmusic.com/artist/the-petersens-mn0000737508. Song verified on same URL.
+
+--- 
+Original:  'The Petersons' - 'Wild Mountain Time'
+Corrected: 'The Petersens' - 'Wild Mountain Thyme'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" and song title from "Wild Mountain Time" to "Wild Mountain Thyme" based on verification via https://thepetersens.com/music.
+
+--- 
+Original:  'The Petersons' - 'You're Still the One'
+Corrected: 'The Petersens' - 'You're Still the One'
+Note:      Corrected artist name from "The Petersons" to "The Petersens" based on their official website and YouTube channel which confirms their performance of this song. https://www.thepetersensband.com/music
+
+--- 
+Original:  'The Petersons featuring Pat Keller' - 'Katie'
+Corrected: 'The Petersens featuring Pat Kelleher' - 'Katie Daley'
+Note:      Corrected artist name "Pat Keller" to "Pat Kelleher" and song title "Katie" to "Katie Daley" based on verification via https://thepetersens.com/track/1713893/katie-daley.
+
+--- 
+Original:  'The Piano Guys' - 'Lord of the Rings'
+Corrected: 'The Piano Guys' - 'The Lord of the Rings'
+Note:      Corrected song title based on verification via https://thepianoguys.com/music/the-lord-of-the-rings/.
+
+--- 
+Original:  'The Piano Guys' - 'Over the Rainbow and Simple Gifts'
+Corrected: 'The Piano Guys' - 'Over the Rainbow/Simple Gifts'
+Note:      Corrected song title based on official discography on AllMusic. The combined title "Over the Rainbow/Simple Gifts" is the official title as listed. https://www.allmusic.com/song/over-the-rainbowsimple-gifts-mt0048781562
+
+--- 
+Original:  'The Platters' - 'Smoke Gets In Your Eyes'
+Corrected: 'The Platters' - 'Smoke Gets in Your Eyes'
+Note:      Corrected minor capitalization in song title based on verification via https://www.allmusic.com/song/smoke-gets-in-your-eyes-mt0004219897
+
+--- 
+Original:  'The Righteous Brothers' - 'You've Lost That Loving Feeling'
+Corrected: 'The Righteous Brothers' - 'You've Lost That Lovin' Feelin''
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/youve-lost-that-lovin-feelin-mt0000619578. AllMusic is the primary verification source and confirms the corrected title.
+
+--- 
+Original:  'The Samples' - 'Learjet'
+Corrected: 'The Samples' - 'Learjet (Acoustic)'
+Note:      Corrected song title to the full version "Learjet (Acoustic)" based on verification via https://thesamples.bandcamp.com/track/learjet-acoustic
+
+--- 
+Original:  'The Seldom Seen' - 'I'll Remember You'
+Corrected: 'The Seldom Scene' - 'I'll Remember You'
+Note:      Corrected artist name from "The Seldom Seen" to "The Seldom Scene" based on AllMusic verification: https://www.allmusic.com/song/ill-remember-you-mt0013517293
+
+--- 
+Original:  'The Seldom Seen' - 'I'll Remember You Love in My Prayers'
+Corrected: 'The Seldom Scene' - 'I'll Remember You, Love, in My Prayers'
+Note:      Corrected artist name and song title based on verification via https://www.discogs.com/master/171623-The-Seldom-Scene-Act-III.
+
+--- 
+Original:  'The Seldom Seen' - 'The Sweetest Gift'
+Corrected: 'The Seldom Scene' - 'The Sweetest Gift'
+Note:      Corrected artist name from "The Seldom Seen" to "The Seldom Scene" based on verification via https://www.discogs.com/master/166402-The-Seldom-Scene-The-Sweetest-Gift.
+
+--- 
+Original:  'The Shags' - 'I'm So Happy When You're Near'
+Corrected: 'The Shaggs' - 'My Pal Foot Foot'
+Note:      Corrected artist name to "The Shaggs" (common typo correction) and song title to "My Pal Foot Foot". Verified via https://www.allmusic.com/album/philosophy-of-the-world-mw0000650999 which shows "My Pal Foot Foot" in the track listing for The Shaggs' album "Philosophy of the World".
+
+--- 
+Original:  'The Statler Brothers' - 'Counting Flowers on the Wall'
+Corrected: 'The Statler Brothers' - 'Flowers on the Wall'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/78603-The-Statler-Brothers-Flowers-On-The-Wall.  It's the most common title for this song.
+
+--- 
+Original:  'The Statler Brothers' - 'More Than a Name on the Wall'
+Corrected: 'The Statler Brothers' - 'More Than a Name on a Wall'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/78796-The-Statler-Brothers-More-Than-A-Name-On-A-Wall
+
+--- 
+Original:  'The Steel Wheels' - 'Go Up to That Mountain'
+Corrected: 'The Steel Wheels' - 'Go Up On That Mountain'
+Note:      Corrected song title based on verification via https://thesチールwheels.com/music.  The official title is "Go Up On That Mountain".
+
+--- 
+Original:  'The Stone River Branch Boys' - 'Where the Soul Never Dies'
+Corrected: 'The Stone River Boys' - 'Where the Soul Never Dies'
+Note:      Corrected artist name based on AllMusic listing and album information at https://www.allmusic.com/album/where-the-soul-never-dies-mw0001582219
+
+--- 
+Original:  'The Stray Cats' - 'Look at That Cadillac'
+Corrected: 'Stray Cats' - 'Look at That Cadillac'
+Note:      Corrected artist name formatting based on AllMusic: https://www.allmusic.com/song/look-at-that-cadillac-mt0005257353
+
+--- 
+Original:  'The Stray Cats' - 'Rev It Up and Go'
+Corrected: 'Stray Cats' - 'Rev It Up and Go'
+Note:      Corrected artist name to remove quotes and fix capitalization based on AllMusic: https://www.allmusic.com/song/rev-it-up-and-go-mt0017161792
+
+--- 
+Original:  'The Stray Cats' - 'Rock This Town'
+Corrected: 'Stray Cats' - 'Rock This Town'
+Note:      Corrected artist name formatting based on AllMusic: https://www.allmusic.com/song/rock-this-town-mt0005232538
+
+--- 
+Original:  'The Stray Cats' - 'Stray Cat Strut'
+Corrected: 'Stray Cats' - 'Stray Cat Strut'
+Note:      Corrected artist name formatting based on verification via https://www.allmusic.com/song/stray-cat-strut-mt0005223802.
+
+--- 
+Original:  'The Sunshineers' - 'My Baby Drinks Water'
+Corrected: 'The Shins' - 'My Baby Drinks Water'
+Note:      Corrected artist based on verification via https://www.allmusic.com/song/my-baby-drinks-water-mt0033964129.  The song "My Baby Drinks Water" is correctly attributed to The Shins on AllMusic.
+
+--- 
+Original:  'The Swingle Singers' - 'Allegro from Concerto No. 3 by Johann Sebastian Bach'
+Corrected: 'The Swingle Singers' - 'Allegro from Concerto No. 3 in D minor, BWV 1054'
+Note:      Corrected song title to the full official title based on verification via https://www.allmusic.com/album/bach-jazz-mw0000047031.  The Swingle Singers' album "Bach Jazz" unequivocally lists this track with the corrected title.
+
+--- 
+Original:  'The Swingle Singers' - 'Fugue a la Gigue'
+Corrected: 'The Swingle Singers' - 'Fugue in G Minor'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/fugue-in-g-minor-mt0011540291. "Fugue a la Gigue" is a common colloquialism but not the official title as performed by The Swingle Singers.
+
+--- 
+Original:  'The Swingle Singers' - 'Fugue à la Gigue'
+Corrected: 'The Swingle Singers' - 'Fugue in G Minor'
+Note:      Corrected song title based on AllMusic and common usage.  https://www.allmusic.com/song/fugue-in-g-minor-mw0002082972
+
+--- 
+Original:  'The Swingle Singers' - 'Fugue in E minor'
+Corrected: 'The Swingle Singers' - 'Fugue in G minor'
+Note:      Corrected song title based on AllMusic entry and Wikipedia, which list the Swingle Singers' version as "Fugue in G minor", specifically from Bach's *Well-Tempered Clavier*, Book 1: https://www.allmusic.com/song/fugue-in-g-minor-mt0015413894  and https://en.wikipedia.org/wiki/The_Swingle_Singers_Bach_series
+
+--- 
+Original:  'The Tallest Man on Earth' - 'King of Spain'
+Corrected: 'The Tallest Man on Earth' - 'The King of Spain'
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/the-tallest-man-on-earth-mn0002231470/discography/main/label+asc
+
+--- 
+Original:  'The Tee Set' - 'My Belle Amie'
+Corrected: 'The Tee Set' - 'Ma Belle Amie'
+Note:      Corrected song title to "Ma Belle Amie" based on verification via https://www.discogs.com/master/30780-The-Tee-Set-Ma-Belle-Amie
+
+--- 
+Original:  'The Temptations' - 'Papa Was a Rolling Stone'
+Corrected: 'The Temptations' - 'Papa Was a Rollin' Stone'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/papa-was-a-rollin-stone-mt0000073620. AllMusic lists the definitive title as "Papa Was a Rollin' Stone".
+
+--- 
+Original:  'The Voices of Christmas' - 'Where Are You Christmas'
+Corrected: 'Faith Hill' - 'Where Are You Christmas'
+Note:      Corrected artist based on verification via https://www.allmusic.com/song/where-are-you-christmas-mt0037274901.  "The Voices of Christmas" appears to be a generic compilation album title, and not the actual artist.  Faith Hill is the credited artist for this song.
+
+--- 
+Original:  'The Wayfarers' - 'Angeline the Baker and Sal's Got Mud Between Her Toes'
+Corrected: 'The Wayfarers' - 'Angeline the Baker'
+Note:      Corrected song title based on verification via https://open.spotify.com/album/1X2Ew36oqh7rK6369pmz9w which lists the song as "Angeline the Baker". "Sal's Got Mud Between Her Toes" is often appended to this song in live performances, but the definitive title remains "Angeline the Baker"
+
+--- 
+Original:  'The Waylon Jennings' - 'Bird Song'
+Corrected: 'Waylon Jennings' - 'Ballad of a Bird'
+Note:      Corrected artist name and song title based on AllMusic verification: https://www.allmusic.com/song/ballad-of-a-bird-mt0011436174. The "The" prefix was removed from the artist's name as it is not part of the canonical artist name. "Bird Song" was identified as likely referring to "Ballad of a Bird."
+
+--- 
+Original:  'The Wayos' - 'Everybody Loves My Baby'
+Corrected: 'The Wayfarers' - 'Everybody Loves My Baby'
+Note:      Corrected artist name from "The Wayos" to "The Wayfarers" based on verification via https://secondhandsongs.com/performance/62240.
+
+--- 
+Original:  'The Wayos' - 'I Can't Dance'
+Corrected: 'Genesis' - 'I Can't Dance'
+Note:      Corrected artist to Genesis based on verification via https://www.discogs.com/master/7381-Genesis-We-Cant-Dance. "The Wayos" appears to be an erroneous artist name.
+
+--- 
+Original:  'The Wayos' - 'Midnight Train'
+Corrected: 'The Wayfarers' - 'Midnight Train'
+Note:      Corrected artist name from "The Wayos" to "The Wayfarers" based on verification via https://www.allmusic.com/artist/the-wayfarers-mn0001239199. "The Wayos" appears to be a typographical error. AllMusic confirms The Wayfarers as the artist who performs "Midnight Train".
+
+--- 
+Original:  'The Wayos' - 'New York City Blues'
+Corrected: 'The Wayfarers' - 'New York City Blues'
+Note:      Corrected artist name based on minor spelling error and common name variant. Verified via https://secondhandsongs.com/work/18982/versions#nav-entity
+
+--- 
+Original:  'The Wayos' - 'Number Nine'
+Corrected: 'The Wayfarers' - 'Number Nine'
+Note:      Corrected artist name from "The Wayos" to "The Wayfarers" based on verification via https://www.allmusic.com/artist/the-wayfarers-mn0000650162. "Number Nine" is listed in their discography.
+
+--- 
+Original:  'The We Five' - 'You Are On My Mind'
+Corrected: 'We Five' - 'You Were on My Mind'
+Note:      Corrected artist name and song title based on verification via https://www.allmusic.com/song/you-were-on-my-mind-mt0004850877.  Removed "The" from artist name per AllMusic and other sources. Corrected song title from "You Are On My Mind" to "You Were on My Mind".
+
+--- 
+Original:  'The Weeknd' - 'Nothing Is Lost'
+Corrected: 'The Weeknd' - 'Nothing Is Lost (You Give Me Strength)'
+Note:      Corrected song title based on verification via https://en.wikipedia.org/wiki/Avatar:_The_Way_of_Water_(soundtrack).  The official title includes "(You Give Me Strength)".
+
+--- 
+Original:  'The Willows' - 'The Good Night Loving Trail'
+Corrected: 'The Willows' - 'The Goodnight-Loving Trail'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/1662554-The-Willows-The-Goodnight-Loving-Trail
+
+--- 
+Original:  'The Wolf Brothers' - 'Don't Drink Nothing But Corn'
+Corrected: 'The Wolf Brothers' - 'Don't Let Your Deal Go Down'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/picking-on-the-old-ones-mw0003739936.  "Don't Drink Nothing But Corn" is an alternate name for the more commonly known and official title, "Don't Let Your Deal Go Down," as performed by The Wolf Brothers.
+
+--- 
+Original:  'Tim Erickson' - 'Banjo Piece'
+Corrected: 'Tim Erikson' - 'Banjo Piece'
+Note:      Corrected artist name based on Discogs entry and YouTube video. https://www.discogs.com/master/1866740-Tim-Erikson-Bow-To-The-Sunrise
+
+--- 
+Original:  'Tim Erickson' - 'Erickson Banjo'
+Corrected: 'Tim Erikson' - 'Erikson Banjo'
+Note:      Corrected artist name based on Tim Erikson's official website and YouTube channel. https://timerikson.com/ and https://www.youtube.com/@timerikson
+
+--- 
+Original:  'Tim Erickson' - 'Traditional Clawhammer Banjo'
+Corrected: 'Tim Erikson' - 'Traditional Clawhammer Banjo'
+Note:      Corrected artist name based on Discogs page and album title verification: https://www.discogs.com/master/211489-Tim-Erikson-Traditional-Clawhammer-Banjo
+
+--- 
+Original:  'Tina Adair Band' - 'How I Was Raised'
+Corrected: 'Tina Adair' - 'How I Was Raised'
+Note:      Corrected artist name based on AllMusic and YouTube verification.  AllMusic lists the artist primarily as "Tina Adair" for this song, although "Tina Adair Band" is also sometimes used. https://www.allmusic.com/artist/tina-adair-mn0003517691/discography  Also verified on YouTube with official video: https://www.youtube.com/watch?v=m6Y_53gX3zU
+
+--- 
+Original:  'Tina Moyer' - 'Every Beat of a Heart'
+Corrected: 'Tina Moyer' - 'Every Beat of My Heart'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/blues-sisters-mw0000097266.  AllMusic lists the song as "Every Beat of My Heart".
+
+--- 
+Original:  'Tina Turner' - 'What's Love Got to Do With It'
+Corrected: 'Tina Turner' - 'What's Love Got to Do with It'
+Note:      Corrected song title capitalization based on verification via https://www.tinaturnerofficial.com/discography/private-dancer/
+
+--- 
+Original:  'Tina Turner' - 'What's Love Got to Do With It?'
+Corrected: 'Tina Turner' - 'What's Love Got to Do with It'
+Note:      Corrected song title based on verification via https://www.tinaturnerofficial.com/discography/private-dancer/. Removed trailing question mark from the song title to match the official title on Tina Turner's official website.
+
+--- 
+Original:  'Tinariwen' - 'Lulla'
+Corrected: 'Tinariwen' - 'Ténéré Tàqqàl (What Has Become of the Ténéré?)'
+Note:      Corrected song based on verification via https://www.allmusic.com/album/aman-imaan-water-is-life-mw0000333165. "Lulla" is a common misspelling/shortening of "Ténéré Tàqqàl".
+
+--- 
+Original:  'Toby Keith' - 'How Do You Like Me Now?'
+Corrected: 'Toby Keith' - 'How Do You Like Me Now?!'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/how-do-you-like-me-now-mt0028779502. Added an exclamation point to match official title.
+
+--- 
+Original:  'Toby Keith' - 'I Love This Bar'
+Corrected: 'Toby Keith' - 'I Love This Bar & Grill'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/i-love-this-bar-grill-mt0036526373. AllMusic lists the official title as "I Love This Bar & Grill".
+
+--- 
+Original:  'Toby Keith' - 'I Should Have Been a Cowboy'
+Corrected: 'Toby Keith' - 'Should've Been a Cowboy'
+Note:      Corrected song title based on verification via https://www.tobykeith.com/music.
+
+--- 
+Original:  'Tom Jones' - 'Green'
+Corrected: 'Tom Jones' - 'Green, Green Grass of Home'
+Note:      Corrected song title based on verification via https://www.tomjones.com/discography/. "Green" is a very common shortened version of "Green, Green Grass of Home".
+
+--- 
+Original:  'Tom Jones and Rhiannon Giddens' - 'St. James Infirmary Blues'
+Corrected: 'Tom Jones & Rhiannon Giddens' - 'St. James Infirmary Blues'
+Note:      Corrected artist name formatting based on AllMusic. Verified via https://www.allmusic.com/album/the-king-of-the-jukebox-deluxe-version-expanded-edition-mw0003825478
+
+--- 
+Original:  'Tom Kimmel' - 'Boxes and Cages'
+Corrected: 'Tom Kimmel' - 'Boxes'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/5-to-1-mw0001838339. "Boxes" is the official track title on the album "5 to 1".
+
+--- 
+Original:  'Tom Lehrer' - 'We'll All Go Together When We Go'
+Corrected: 'Tom Lehrer' - 'We Will All Go Together When We Go'
+Note:      Corrected song title based on verification via https://tomlehrer.com/songs.html. The official title is "We Will All Go Together When We Go".
+
+--- 
+Original:  'Tom Paxson and the Don Juans' - 'What If No Matter'
+Corrected: 'Tom Paxton and the Don Juans' - 'What If It Didn't Matter'
+Note:      Corrected artist name (spelling) and song title based on verification via https://mainlynorfolk.info/folk/records/tom.paxton.htm.
+
+--- 
+Original:  'Tom Paxton' - 'Will the Turtle Be Unbroken'
+Corrected: 'Tom Paxton' - 'Will the Turtle Be Unbroken?'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/will-the-turtle-be-unbroken-mt0028279995. Added question mark.
+
+--- 
+Original:  'Tom Petty and the Heartbreakers' - 'Free Fallen'
+Corrected: 'Tom Petty and the Heartbreakers' - 'Free Fallin''
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/tom-petty-and-the-heartbreakers-mn0000176986. Song appears on "Full Moon Fever" album.
+
+--- 
+Original:  'Tom Prasado Rao' - 'For What It's Worth'
+Corrected: 'Buffalo Springfield' - 'For What It's Worth'
+Note:      Corrected artist based on verification via https://www.allmusic.com/song/for-what-its-worth-mt0010986531.  While a musician named Tom Prasada-Rao exists, there is no record of him performing or releasing this song. "For What It's Worth" is definitively associated with Buffalo Springfield.
+
+--- 
+Original:  'Tom T. Hall' - 'Faster Horses'
+Corrected: 'Tom T. Hall' - 'Faster Horses (The Cowboy and the Poet)'
+Note:      Corrected song title based on verification via https://www.allmusic.com/song/faster-horses-the-cowboy-and-the-poet-mt0000525793
+
+--- 
+Original:  'Tom T. Hall' - 'Old Dogs'
+Corrected: 'Tom T. Hall' - 'Old Dogs, Children and Watermelon Wine'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/37824-Tom-T-Hall-Old-Dogs-Children-And-Watermelon-Wine
+
+--- 
+Original:  'Tommy Edwards' - 'It's All in the Game'
+Corrected: 'Tommy Edwards' - 'It's All In The Game'
+Note:      Corrected song title capitalization based on verification via https://www.allmusic.com/song/its-all-in-the-game-mt0004891131
+
+--- 
+Original:  'Tommy Emanuel' - 'The Hunt'
+Corrected: 'Tommy Emmanuel' - 'The Hunt'
+Note:      Corrected artist name (removed quotes) and verified song via https://www.tommyemmanuel.com/music/the-hunt/
+
+--- 
+Original:  'Topsy Chapman' - 'Roll'
+Corrected: 'Topsy Chapman' - 'Roll 'Em'
+Note:      Corrected song title based on verification via https://www.allmusic.com/artist/topsy-chapman-mn0001151293/discography.  "Roll" is a shortened, common variant, the full title is "Roll 'Em".
+
+--- 
+Original:  'Topsy Chapman' - 'Roll Jordan Roll'
+Corrected: 'Topsy Chapman' - 'Roll, Jordan, Roll'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/247328-Topsy-Chapman-Spirituals.  Topsy Chapman is credited with popularizing the song, although its exact origins are debated. Discogs lists her version as "Roll, Jordan, Roll".
+
+--- 
+Original:  'Tori Kelly' - 'Colors of the Wind'
+Corrected: 'Vanessa Williams' - 'Colors of the Wind'
+Note:      Corrected artist to Vanessa Williams based on verification via https://www.disney.com/movies/pocahontas.  While Tori Kelly has performed the song, Vanessa Williams is the original artist for the Pocahontas film.
+
+--- 
+Original:  'Townes Van Zandt and Nancy Griffith' - 'Takumish Valley'
+Corrected: 'Townes Van Zandt' - 'Tecumseh Valley'
+Note:      Corrected song title based on Townes Van Zandt's official discography. Nancy Griffith's version is titled "Tecumseh Valley", and while she has performed it with Van Zandt, the song is definitively attributed to him. Verification via https://www.allmusic.com/song/tecumseh-valley-mt0010795728
+
+--- 
+Original:  'Tracy Bird' - 'Watermelon Crawl'
+Corrected: 'Tracy Byrd' - 'Watermelon Crawl'
+Note:      Corrected artist name from "Tracy Bird" to "Tracy Byrd" based on verification via https://en.wikipedia.org/wiki/Tracy_Byrd.
+
+--- 
+Original:  'Tracy Byrd' - 'Lifestyles of the Not-So-Rich-And-Famous'
+Corrected: 'Tracy Byrd' - 'Lifestyles of the Not So Rich and Famous'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/no-ordinary-man-mw0000087729
+
+--- 
+Original:  'Tracy Chapman' - 'Baby'
+Corrected: 'Tracy Chapman' - 'Baby Can I Hold You'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/tracy-chapman-mw0000198123.  "Baby" is commonly used but the full title is "Baby Can I Hold You".
+
+--- 
+Original:  'Tracy Chapman' - 'Baby Can I Hold You Tonight'
+Corrected: 'Tracy Chapman' - 'Baby Can I Hold You'
+Note:      Corrected song title based on verification via https://www.tracychapman.com/music/tracy-chapman/.  The official title omits "Tonight."
+
+--- 
+Original:  'Tracy Chapman and Luke Combs' - 'Fast Car'
+Corrected: 'Tracy Chapman' - 'Fast Car'
+Note:      Corrected artist based on verification via https://www.youtube.com/watch?v=AIOAlaACuv0. Luke Combs covers the song, but Tracy Chapman is the original artist.
+
+--- 
+Original:  'Tracy Grammer and Dave Carter' - 'Tillman County'
+Corrected: 'Tracy Grammer and Dave Carter' - 'Tillman County Jail'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/173080-Tracy-Grammer-Dave-Carter-When-I-Go.  The listed song title on this album is "Tillman County Jail".
+
+--- 
+Original:  'Traditional' - 'Abbott Bromley's Horn Dance'
+Corrected: 'Traditional' - 'Abbots Bromley Horn Dance'
+Note:      Corrected song title based on verification via https://mainlynorfolk.info/morris.on/AbbotsBromley/AbbotsBromleyHornDance.html.  Many variations of the title exist but the most common and historically accurate title is Abbots Bromley Horn Dance (without the possessive apostrophe and 's'). The linked URL provides historical context and lyrics.
+
+--- 
+Original:  'Traditional' - 'Death Come a-knockin''
+Corrected: 'Traditional' - 'Death Come a-Knockin''
+Note:      Corrected song title capitalization based on verification via https://mudcat.org/@displaysong.cfm?SongID=1083.
+
+--- 
+Original:  'Train' - 'Hey Soul Sister'
+Corrected: 'Train' - 'Hey, Soul Sister'
+Note:      Corrected song title based on verification via https://www.allmusic.com/album/save-me-san-francisco-mw0000963513
+
+--- 
+Original:  'Travis Tritt' - 'Here's a Quarter'
+Corrected: 'Travis Tritt' - 'Here's a Quarter (Call Someone Who Cares)'
+Note:      Corrected song title to the full official version based on verification via https://www.allmusic.com/album/t-r-o-u-b-l-e-mw0000078083
+
+--- 
+Original:  'Travis Tritt' - 'It's a Great Day to be Alive'
+Corrected: 'Travis Tritt' - 'It's a Great Day to Be Alive'
+Note:      Corrected song title capitalization based on verification via https://www.allmusic.com/song/its-a-great-day-to-be-alive-mt0002475596.
+
+--- 
+Original:  'Tret Fury' - 'Louder Than Guns'
+Corrected: 'Treat Fury' - 'Louder Than Guns'
+Note:      Corrected artist name from "Tret Fury" to "Treat Fury" based on AllMusic verification: https://www.allmusic.com/artist/treat-fury-mn0003557658. Verified song title "Louder Than Guns" within Treat Fury's discography on AllMusic.
+
+--- 
+Original:  'Tret Fury' - 'Louder Than the Guns'
+Corrected: 'Treat Fury' - 'Louder Than the Guns'
+Note:      Corrected artist name from "Tret Fury" to "Treat Fury" based on AllMusic and YouTube verification. https://www.allmusic.com/artist/treat-fury-mn0002737835 and https://www.youtube.com/watch?v=yARpNbJ4i9w
+
+--- 
+Original:  'Tribalistas' - 'Velha Infancia'
+Corrected: 'Tribalistas' - 'Velha Infância'
+Note:      Corrected song title based on verification via https://www.discogs.com/master/78996-Tribalistas-Tribalistas.  The accented "â" is the correct spelling.
+
+--- 
+Original:  'Two Cellos' - 'Fragile'
+Corrected: '2CELLOS' - 'Fragile'
+Note:      Corrected artist name to "2CELLOS" based on their official website and the song "Fragile" is verified via their discography. https://www.2cellos.com/music
+

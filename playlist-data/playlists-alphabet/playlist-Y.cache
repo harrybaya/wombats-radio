@@ -1,0 +1,52 @@
+{
+  "Yellow Room Gang::Safe Travels": {
+    "ORIGINAL_ARTIST": "Yellow Room Gang",
+    "ORIGINAL_SONG": "Safe Travels",
+    "CORRECTED_ARTIST": "Yellow Room Gang",
+    "CORRECTED_SONG": "Safe Travels",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "Gemini suggested URL 'https://www.youtube.com/watch?v=W3A2gQ1J5gE' failed content check: YouTube content mismatch: Artist found: False, Song found: False. Page URL: https://www.youtube.com/watch?v=W3A2gQ1J5gE. Asking Gemini for another URL.",
+    "VERIFICATION_URL": ""
+  },
+  "Yiruma::River Flows In You": {
+    "ORIGINAL_ARTIST": "Yiruma",
+    "ORIGINAL_SONG": "River Flows In You",
+    "CORRECTED_ARTIST": "Yiruma",
+    "CORRECTED_SONG": "River Flows In You",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "YES",
+    "NOTE": "Verified via Gemini URL and script content check. Verification successful via the artist's official YouTube channel, which features a video of the song.. Details: Content verified via YouTube video title/channel.",
+    "VERIFICATION_URL": "https://www.youtube.com/watch?v=7maJOI3QMu0"
+  },
+  "Ylvis::The Fox (What Does the Fox Say?)": {
+    "ORIGINAL_ARTIST": "Ylvis",
+    "ORIGINAL_SONG": "The Fox (What Does the Fox Say?)",
+    "CORRECTED_ARTIST": "Ylvis",
+    "CORRECTED_SONG": "The Fox (What Does the Fox Say?)",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "YES",
+    "NOTE": "Verified via Gemini URL and script content check. Verified via the official music video on YouTube, which clearly attributes the song \"The Fox (What Does The Fox Say?)\" to Ylvis.. Details: Content verified via YouTube video title/channel.",
+    "VERIFICATION_URL": "https://www.youtube.com/watch?v=jofNR_WkoCE"
+  },
+  "Yo-Yo Ma::Hard Times": {
+    "ORIGINAL_ARTIST": "Yo-Yo Ma",
+    "ORIGINAL_SONG": "Hard Times",
+    "CORRECTED_ARTIST": "Yo-Yo Ma",
+    "CORRECTED_SONG": "Hard Times",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "Verification failed after 1 Gemini URL lookup attempts: Unable to find a verifiable source for a song titled exactly \"Hard Times\" by this artist. However, the artist has a well-known recording of \"Hard Times Come Again No More\" on the album \"Songs from the Arc of Life\", which is likely the intended song.",
+    "VERIFICATION_URL": ""
+  },
+  "Young People's Chorus of New York City::Weemaway (The Lion Sleeps Tonight)": {
+    "ORIGINAL_ARTIST": "Young People's Chorus of New York City",
+    "ORIGINAL_SONG": "Weemaway (The Lion Sleeps Tonight)",
+    "CORRECTED_ARTIST": "Young People's Chorus of New York City",
+    "CORRECTED_SONG": "Weemaway (The Lion Sleeps Tonight)",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "Verification failed after 1 Gemini URL lookup attempts: An exhaustive search did not find any verifiable release for the exact title \"Weemaway (The Lion Sleeps Tonight)\". While the artist has a verified recording of a song titled \"The Lion Sleeps Tonight\" on the compilation album \"Dream a Little\", this does not match the specific track name requested for verification.",
+    "VERIFICATION_URL": ""
+  }
+}

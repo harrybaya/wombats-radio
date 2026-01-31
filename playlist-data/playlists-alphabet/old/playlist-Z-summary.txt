@@ -1,0 +1,20 @@
+--- 
+Original:  'Zac Brown Band' - 'Day for the Dead'
+Corrected: 'Zac Brown Band' - 'Day For The Dead'
+Note:      Corrected song title capitalization to match official discography.
+
+--- 
+Original:  'Zager and Evans' - 'In the Year 2525'
+Corrected: 'Zager and Evans' - 'In the Year 2525 (Exordium & Terminus)'
+Note:      Corrected song title to the full official title from the discography.
+
+--- 
+Original:  'Zo Speaks' - 'Money's Our God'
+Corrected: 'Zoe Speaks' - 'Money's Our God'
+Note:      Corrected artist capitalization. Exact song title match found in discography.
+
+--- 
+Original:  'Zoe Speaks' - 'Just a Rose'
+Corrected: 'Zoe Speaks' - 'Just A Rose Will Do'
+Note:      Corrected song title to the definitive version from Zoe Speaks' discography.
+

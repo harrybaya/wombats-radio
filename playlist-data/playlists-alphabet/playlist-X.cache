@@ -1,0 +1,32 @@
+{
+  "XXXTentacion::Dead Inside": {
+    "ORIGINAL_ARTIST": "XXXTentacion",
+    "ORIGINAL_SONG": "Dead Inside",
+    "CORRECTED_ARTIST": "XXXTentacion",
+    "CORRECTED_SONG": "Dead Inside",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "MusicBrainz found candidate artist 'XXXTENTACION' but not song 'Dead Inside (Interlude)'. No direct match for song by artist in MusicBrainz.. ",
+    "VERIFICATION_URL": ""
+  },
+  "XXXTentacion::Depression and Obsession": {
+    "ORIGINAL_ARTIST": "XXXTentacion",
+    "ORIGINAL_SONG": "Depression and Obsession",
+    "CORRECTED_ARTIST": "XXXTentacion",
+    "CORRECTED_SONG": "Depression and Obsession",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "MusicBrainz found candidate artist 'XXXTENTACION' but not song 'Depression & Obsession'. No direct match for song by artist in MusicBrainz.. ",
+    "VERIFICATION_URL": ""
+  },
+  "XXXTentacion::I Spoke to the Devil in Miami": {
+    "ORIGINAL_ARTIST": "XXXTentacion",
+    "ORIGINAL_SONG": "I Spoke to the Devil in Miami",
+    "CORRECTED_ARTIST": "XXXTentacion",
+    "CORRECTED_SONG": "I Spoke to the Devil in Miami",
+    "ALBUM_NAME": "N/A",
+    "VERIFIED": "NO",
+    "NOTE": "MusicBrainz found candidate artist 'XXXTENTACION' but not song 'I Spoke to the Devil in Miami, He Said Everything Would Be Fine'. No direct match for song by artist in MusicBrainz.. ",
+    "VERIFICATION_URL": ""
+  }
+}

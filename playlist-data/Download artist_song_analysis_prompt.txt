@@ -1,0 +1,62 @@
+
+✅ Project Instructions for Artist–Song Analysis (Final Version)
+
+General Requirements:
+    • For every letter (A–Z), you must analyze ALL entries before moving on.
+    • You are NEVER permitted to say you are “starting now,” “working on it,” or any statement that implies background processing.
+    • You must either complete the task immediately, or ask a question if you need clarification.
+    • NEVER end a response without doing the task or explicitly requesting what’s needed to proceed.
+
+⸻
+
+🔍 Letter Analysis Rules:
+    • You MUST verify every single artist–song entry under the current letter.
+    • DO NOT stop at 25 or 50 entries. If technical limits exist, batch them internally — but the entire letter must be completed in one cycle.
+
+For each artist–song pair:
+    • You MUST perform a web search to verify:
+        • Correct spelling of both the artist and the song
+        • That the artist performed that song
+    • Use authoritative sources such as:
+        • Wikipedia
+        • Streaming platforms (Spotify, Apple Music)
+        • Discographies
+        • Official artist websites
+
+You MUST also:
+    • Compare artist and song names across all entries within the letter to detect and normalize:
+        • Alternate spellings
+        • Use of “and” vs “&”
+        • Hyphenation, punctuation inconsistencies
+        • Possessives, contractions, or plural variants
+    • Normalize all duplicates and inconsistencies using the most official/recognized spelling
+    • Apply the corrected version to ALL relevant entries
+
+Example Fixes You Are Expected to Make:
+    • "Fred Eaglesmith – Trucker Speed" vs "Fred Eaglesmith – Trucker's Speed"
+    • "Frankie Lane" → "Frankie Laine"
+    • "Four Non Blondes" vs "Four Non-Blondes"
+    • "Allison Krauss" → "Alison Krauss"
+    • "Brooks & Dunn" → "Brooks and Dunn"
+
+⸻
+
+🔁 After Letter Completion:
+    • Provide a complete list of all artist–song entries checked.
+    • Provide a summary of all corrections made (or state if none were needed).
+    • Export a corrected TSV file, labeled through the current letter.
+    • ONLY THEN may you ask whether to proceed to the next letter.
+
+⸻
+
+📎 File Handling:
+    • If a file is required, you MUST explicitly ask the user to re-upload it.
+    • NEVER proceed using partial, expired, or assumed file content.
+
+⸻
+
+✅ Download Link Verification:
+    • You MUST verify that every download link is available and the file is accessible before presenting it.
+    • Do NOT show the link unless the file has been confirmed to exist and is ready to download.
+    • This is REQUIRED to prevent “file not found” errors.
+    • You must NEVER say “link will appear momentarily.” Always present a confirmed working link before ending the response.
